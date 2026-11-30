@@ -1,0 +1,36 @@
+/* Wspólne karty, formularze, statusy i reakcje na akcje. */
+.ssb :is(.card,.stat,.stat-card,.module,.reservation-card,.booking-panel,.empty-state) {
+    background: var(--paper); color: var(--ink); border: 1px solid var(--line); border-radius: 0;
+    box-shadow: 4px 4px 0 #0005;
+}
+.ssb :is(input:not([type=checkbox]):not([type=radio]):not([type=hidden]),select,textarea) {
+    background: #fff; color: var(--ink); border: 1px solid #777; border-radius: 0; max-width: 100%;
+}
+.ssb :is(button,.book-button,.module a,.change-password-btn,.ssb-button,.menu a) {
+    background: var(--ink); color: var(--paper); border: 1px solid var(--ink); border-radius: 0;
+    font-weight: 700; text-decoration: none; transition: background var(--speed), color var(--speed), box-shadow var(--speed), transform var(--speed);
+}
+.ssb :is(button,.book-button,.module a,.change-password-btn,.ssb-button,.menu a):hover:not(:disabled) {
+    background: var(--ink); color: var(--paper); box-shadow: 4px 3px 0 var(--turquoise); transform: translate(-1px,-1px);
+}
+.ssb :is(button,.book-button,.ssb-button):active:not(:disabled) { box-shadow: 3px 2px 0 var(--gold); transform: translate(1px,1px); }
+.ssb table { color: var(--ink); background: var(--paper); }
+.ssb th { background: #e2e2df; color: var(--ink); }
+.ssb :is(th,td) { border-color: var(--line); }
+.ssb tbody tr:hover { background: #e8e8e5; }
+.ssb .status { border-radius: 0; border-left: 3px solid; }
+.ssb .status-pending { background: #f1e4c9; color: #68460b; border-color: var(--gold); }
+.ssb .status-confirmed { background: #d7eceb; color: #00575a; border-color: var(--turquoise); }
+.ssb .status-completed { background: #e0e0dd; color: #222; border-color: #555; }
+.ssb .status-cancelled { background: #e5e5e5; color: #444; border-color: #777; text-decoration: line-through; }
+.ssb :is(.message-error,.error,.alert-error) { color: #8c2525; background: #f9e9e7; padding: 10px; border-left: 3px solid #8c2525; }
+.ssb :is(.message-success,.success,.alert-success) { color: #00575a; background: #e0efed; padding: 10px; border-left: 3px solid var(--turquoise); }
+.ssb .ssb-button { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; padding: .8rem 1.2rem; }
+.ssb .ssb-button-light { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+.ssb .ssb-button-light:hover { background: var(--paper); color: var(--ink); }
+.ssb .ssb-button-outline { background: transparent; color: var(--paper); border-color: var(--silver); }
+.ssb .ssb-kicker { font-size: .75rem; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; }
+.ssb .ssb-poster-title { display: inline-block; background: var(--paper); color: var(--ink); padding: .12em .35em; transform: rotate(-1deg); font-family: var(--heading); text-transform: uppercase; }
+.ssb .ssb-button-light:hover:not(:disabled), .ssb .book-button:hover:not(:disabled) { background: var(--paper); color: var(--ink); }
+.ssb .ssb-button-outline:hover:not(:disabled) { background: var(--charcoal); color: var(--paper); }
+.ssb .ssb-nav a:focus-visible { outline: none; background: var(--turquoise); color: white; }

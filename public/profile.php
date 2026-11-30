@@ -84,10 +84,16 @@ function e(string $value): string
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mój profil — Sharp Society Barber</title>
     <link rel="stylesheet" href="css/style-public-profile.css">
+    <link rel="stylesheet" href="css/style-variables.css">
+    <link rel="stylesheet" href="css/style-base.css">
+    <link rel="stylesheet" href="css/style-components.css">
+    <link rel="stylesheet" href="css/style-layout.css">
+    <link rel="stylesheet" href="css/style-public-auth.css">
 </head>
-<body>
+<body class="ssb ssb-auth">
 
 <div class="container">
+    <a class="ssb-brand" href="index.php">SHARP SOCIETY<small>BARBER</small></a>
     <h1>Mój profil</h1>
 
     <?php if ($success !== ''): ?>
@@ -164,5 +170,6 @@ function e(string $value): string
 </div>
 
 <script src="js/script-public-profile.js" defer></script>
+    <aside class="auth-art" aria-hidden="true"><img src="assets/images/guitar-mural.webp" alt=""></aside>
 </body>
 </html>

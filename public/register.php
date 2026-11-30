@@ -164,10 +164,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST')
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rejestracja — Sharp Society Barber</title>
     <link rel="stylesheet" href="css/style-public-register.css">
+    <link rel="stylesheet" href="css/style-variables.css">
+    <link rel="stylesheet" href="css/style-base.css">
+    <link rel="stylesheet" href="css/style-components.css">
+    <link rel="stylesheet" href="css/style-layout.css">
+    <link rel="stylesheet" href="css/style-public-auth.css">
 </head>
-<body>
+<body class="ssb ssb-auth">
 <!-- Zawartość główna panelu. -->
 <main class="container">
+    <a class="ssb-brand" href="index.php">SHARP SOCIETY<small>BARBER</small></a>
     <h1>Rejestracja</h1>
 
     <?php foreach ($errors as $error): ?>
@@ -208,9 +214,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST')
 
         <button type="submit">Zarejestruj się</button>
     </form>
+    <a class="auth-back" href="index.php">← Strona główna</a>
     <p class="login-link">Masz już konto? 
         <a href="login.php">Zaloguj się</a></p>
 </main>
 <script src="js/script-public-register.js" defer></script>
+    <aside class="auth-art" aria-hidden="true"><img src="assets/images/guitar-mural.webp" alt=""></aside>
 </body>
 </html>

@@ -1,0 +1,35 @@
+/* Ekspresyjny panel klienta i czytelna rezerwacja. */
+.ssb-client .booking-page { width: min(100% - 2rem,1050px); }
+.ssb-client .booking-heading p,.ssb-client .booking-back,.ssb-client .booking-eyebrow,.ssb-client .page-heading p { color: var(--silver); }
+.ssb-client .booking-heading h1 { font-size: clamp(2rem,5vw,4rem); }
+.ssb-client .booking-panel { position: relative; }
+.ssb-client .booking-panel h2 { font-family: var(--heading); font-size: 1.5rem; text-transform: uppercase; }
+.ssb-client .booking-day-column { background: #e9e9e6; border-radius: 0; border-color: #aaa; }
+.ssb-client .booking-day-heading,.ssb-client .booking-hour,.ssb-client .booking-navigation button { background: #fff; color: var(--ink); border: 1px solid #aaa; }
+.ssb-client .day-current { border: 2px solid var(--turquoise); }
+.ssb-client .day-free .booking-day-heading,.ssb-client .legend-free { background: #d0e7e5; color: var(--ink); }
+.ssb-client .day-partial .booking-day-heading,.ssb-client .legend-partial { background: #e9d8b7; color: var(--ink); }
+.ssb-client .day-full .booking-day-heading,.ssb-client .legend-full { background: #a7a7a7; color: var(--ink); }
+.ssb-client .day-closed .booking-day-heading,.ssb-client .legend-closed { background: repeating-linear-gradient(135deg,#ddd 0 4px,#f5f5f3 4px 8px); color: var(--ink); }
+.ssb-client .booking-hour.hour-selected { background: var(--turquoise); color: #fff; border-color: var(--turquoise); }
+.ssb-client .booking-summary dt,.ssb-client .booking-legend,.ssb-client .booking-empty { color: var(--muted); }
+.ssb-client .booking-submit { border: 1px solid var(--ink); }
+.ssb-client .booking-message:empty { padding: 0; }
+.ssb-client .booking-message.message-success { border-left: 5px solid var(--gold); font-weight: 800; animation: stamp-in 300ms ease-out; }
+@keyframes stamp-in { from { transform: scale(.96) rotate(-1deg); opacity: .5; } to { transform: none; opacity: 1; } }
+.ssb-client .reservation-card .card-details p,.ssb-client .stat-card h3 { color: var(--muted); }
+.ssb-client .book-button { background: var(--paper); color: var(--ink); }
+.ssb-client .book-button:hover { background: var(--paper); color: var(--ink); }
+.ssb-client .service-picker { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,155px),1fr)); gap: .7rem; margin: 0 0 1.4rem; }
+.ssb-client .service-picker button { background: #fff; color: var(--ink); padding: .7rem; text-align: left; border: 1px solid #aaa; margin: 0; }
+.ssb-client .service-picker button:hover { background: #fff; color: var(--ink); }
+.ssb-client .service-picker button[aria-pressed=true] { border: 2px solid var(--turquoise); box-shadow: 3px 3px 0 var(--turquoise); }
+.ssb-client .service-picker img { height: 55px; width: 100%; object-fit: contain; }
+.ssb-client .service-picker strong,.ssb-client .service-picker small { display: block; }
+.ssb-client .service-picker small { font-weight: 400; }
+.ssb-client .booking-submit:not(:disabled):hover { box-shadow: 6px 4px 0 var(--turquoise), -5px -3px 0 var(--gold); }
+.ssb-client .booking-hour:hover:not(:disabled), .ssb-client .booking-navigation button:hover:not(:disabled) { background: var(--paper); color: var(--ink); }
+.ssb-client .booking-hour.hour-selected:hover:not(:disabled) { background: var(--turquoise); color: white; }
+.ssb-client .service-picker button:hover:not(:disabled) { background: white; color: var(--ink); }
+.ssb-client .empty-state { padding: 1.5rem; }
+.ssb-client .section > h2 { color: var(--paper); }

@@ -167,8 +167,13 @@ $users = $stmt->fetchAll(PDO::FETCH_ASSOC);
     <title>Użytkownicy — Sharp Society Barber</title>
     <link rel="stylesheet" href="../css/style-admin-users.css">
     <link rel="stylesheet" href="../css/style-admin-nav.css">
+    <link rel="stylesheet" href="../css/style-variables.css">
+    <link rel="stylesheet" href="../css/style-base.css">
+    <link rel="stylesheet" href="../css/style-components.css">
+    <link rel="stylesheet" href="../css/style-layout.css">
+    <link rel="stylesheet" href="../css/style-workspace.css">
 </head>
-<body>
+<body class="ssb ssb-work ssb-admin">
 
     <header class="topbar">
         <h1>Sharp Society Barber</h1>

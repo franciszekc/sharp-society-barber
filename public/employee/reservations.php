@@ -269,9 +269,14 @@ if ($employeeId > 0 && $employeeActive) {
 
     <link rel="stylesheet" href="../css/style-employee-common.css">
     <link rel="stylesheet" href="../css/style-employee-reservations.css">
+    <link rel="stylesheet" href="../css/style-variables.css">
+    <link rel="stylesheet" href="../css/style-base.css">
+    <link rel="stylesheet" href="../css/style-components.css">
+    <link rel="stylesheet" href="../css/style-layout.css">
+    <link rel="stylesheet" href="../css/style-workspace.css">
 </head>
 
-<body>
+<body class="ssb ssb-work ssb-employee">
 
     <header class="topbar">
         <div class="container">
@@ -280,7 +285,7 @@ if ($employeeId > 0 && $employeeActive) {
 
             <nav>
                 <a href="index.php">Panel główny</a>
-                <a href="reservations.php">Rezerwacje</a>
+                <a href="reservations.php" aria-current="page">Rezerwacje</a>
                 <a href="../profile.php">Mój profil</a>
                 <form action="../logout.php" method="POST" class="logout-form">
                     <input type="hidden" name="csrf_token"

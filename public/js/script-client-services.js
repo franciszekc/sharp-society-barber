@@ -80,7 +80,37 @@ function renderSelects() {
         'Wybierz barbera',
         employee => `${employee.name} ${employee.surname}`
     );
+    renderServiceCards();
 
+}
+
+// Karty usług korzystają z tego samego wyboru i walidacji co lista.
+function renderServiceCards() {
+    const picker = document.querySelector('#service-picker');
+    if (!picker) return;
+    picker.replaceChildren();
+    for (const service of data.services) {
+        if (employeeId && !matches(service.id, employeeId)) continue;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.setAttribute('aria-pressed', String(serviceId === String(service.id)));
+        const icon = document.createElement('img');
+        icon.alt = '';
+        const category = String(service.category).toLowerCase();
+        icon.src = '../assets/icons/' + (category.includes('brod') ? 'razor' : category.includes('pakiet') || category.includes('premium') ? 'clipper' : 'scissors') + '.svg';
+        const name = document.createElement('strong');
+        name.textContent = service.name;
+        const details = document.createElement('small');
+        details.textContent = `${service.duration} min · ${Number(service.price).toFixed(2).replace('.', ',')} zł`;
+        button.append(icon, name, details);
+        button.addEventListener('click', () => {
+            serviceSelect.value = String(service.id);
+            serviceSelect.dispatchEvent(new Event('change'));
+            const selected = picker.querySelector('[aria-pressed="true"]');
+            if (selected) selected.focus();
+        });
+        picker.append(button);
+    }
 }
 
 // Formatowanie daty dla użytkownika.

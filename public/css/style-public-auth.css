@@ -1,0 +1,8 @@
+/* Logowanie, rejestracja i ustawienia konta na jasnym plakacie. */
+.ssb.ssb-auth { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: center; padding: clamp(1rem,4vw,4rem); gap: 2rem; }
+.ssb-auth .container { width: min(100%,540px); max-width: 540px; margin: 0 auto; padding: clamp(1.2rem,4vw,2.7rem); background: var(--paper); color: var(--ink); border-radius: 0; box-shadow: 8px 8px 0 #0008; border-top: 5px solid var(--turquoise); }
+.ssb-auth .container h1 { text-align: left; font-size: clamp(2rem,4vw,3.5rem); margin: .65em 0; }
+.ssb-auth .ssb-brand { color: var(--ink); }
+.ssb-auth .auth-art img { width: 100%; max-height: 80vh; object-fit: contain; mix-blend-mode: screen; }
+.ssb-auth .auth-back { display: block; margin-top: 1.2rem; font-size: .9rem; }
+@media(max-width: 800px) { .ssb.ssb-auth { grid-template-columns: 1fr; } .ssb-auth .auth-art { display: none; } }

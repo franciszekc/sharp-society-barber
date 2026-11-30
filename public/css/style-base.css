@@ -1,0 +1,27 @@
+/* Wspólna typografia, powierzchnie i dostępność. */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body.ssb {
+    margin: 0; min-height: 100vh; padding: 0;
+    background: var(--ink); color: var(--paper); font-family: var(--body);
+    line-height: 1.5; isolation: isolate;
+}
+body.ssb::before {
+    content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background: url('../assets/textures/grain.webp'); opacity: .065;
+}
+.ssb h1, .ssb h2, .ssb h3, .ssb h4 { line-height: 1.12; }
+.ssb h1, .ssb .page-heading h1, .ssb .booking-heading h1 {
+    font-family: var(--heading); font-weight: 900; text-transform: uppercase; letter-spacing: .025em;
+}
+.ssb a { color: inherit; }
+.ssb :focus-visible { outline: 3px solid var(--turquoise); outline-offset: 3px; }
+.ssb img { max-width: 100%; }
+.ssb button, .ssb input, .ssb select, .ssb textarea { font-family: var(--body); }
+.ssb button:disabled { cursor: not-allowed; opacity: .45; }
+.ssb .muted, .ssb .hint, .ssb .empty, .ssb .booking-hint { color: var(--muted); }
+.ssb .table-wrapper { overflow-x: auto; }
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .ssb *, .ssb *::before, .ssb *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

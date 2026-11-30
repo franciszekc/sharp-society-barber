@@ -1,0 +1,11 @@
+/* Nawigacja marki i wspólne układy stron. */
+.ssb .ssb-brand { display: inline-flex; flex-direction: column; line-height: .9; font-family: var(--heading); font-weight: 900; font-style: italic; text-decoration: none; font-size: 1.65rem; letter-spacing: -.035em; white-space: nowrap; }
+.ssb .ssb-brand small { font-family: var(--body); font-style: normal; font-size: .58rem; letter-spacing: .42em; margin-top: .55rem; text-align: center; }
+.ssb .ssb-header { display: flex; align-items: center; justify-content: space-between; gap: 1.4rem; padding: 1.3rem clamp(1rem,4vw,4rem); border-bottom: 1px solid #555; background: #111e; }
+.ssb .ssb-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; }
+.ssb .ssb-nav a { text-decoration: none; color: var(--ink); background: var(--paper); font-weight: 900; font-style: italic; text-transform: uppercase; padding: .45rem .85rem; clip-path: polygon(1% 5%,99% 0,97% 95%,0 100%); transition: background var(--speed); }
+.ssb .ssb-nav a:hover,.ssb .ssb-nav a[aria-current=page] { background: var(--turquoise); color: white; }
+.ssb .ssb-nav form { margin: 0; }
+.ssb .ssb-nav button { margin: 0; width: auto; padding: .45rem .8rem; border-color: #aaa; }
+.ssb .ssb-footer { border-top: 1px solid #555; padding: 1.5rem clamp(1rem,4vw,4rem); color: var(--silver); font-size: .85rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+@media(max-width: 800px) { .ssb .ssb-header { align-items: flex-start; flex-direction: column; } }

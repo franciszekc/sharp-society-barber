@@ -1,0 +1,20 @@
+/* Stonowane panele robocze z boczną nawigacją. */
+.ssb-work .topbar { background: var(--charcoal); color: var(--paper); padding: 1.5rem 1rem; border-right: 1px solid #555; align-items: stretch; justify-content: flex-start; flex-direction: column; gap: 1.5rem; }
+.ssb-work .topbar h1 { font-size: 1.5rem; }
+.ssb-work .topbar nav { display: flex; flex-direction: column; align-items: stretch; gap: .35rem; }
+.ssb-work .topbar nav a { display: block; white-space: normal; padding: .65rem .7rem; color: var(--paper); border-left: 3px solid transparent; text-decoration: none; }
+.ssb-work .topbar nav a:hover,.ssb-work .topbar nav a[aria-current=page] { border-left-color: var(--turquoise); background: #ffffff10; text-decoration: none; }
+.ssb-work .topbar nav form { margin: .5rem 0 0; }
+.ssb-work .topbar nav button { color: var(--paper); background: transparent; border: 1px solid #777; padding: .6rem; margin: 0; }
+.ssb-work > .container { width: auto; min-width: 0; max-width: 1600px; margin: 0; padding: clamp(1rem,3vw,2.5rem); }
+.ssb-work > .container > h2 { font-family: var(--heading); font-size: clamp(1.8rem,3vw,2.7rem); text-transform: uppercase; }
+.ssb-work .welcome { color: var(--silver); }
+.ssb-work .notice { color: var(--ink); background: var(--paper); border-left: 4px solid var(--gold); border-radius: 0; }
+.ssb-work .active { color: #00575a; } .ssb-work .inactive { color: #555; }
+.ssb-work .card :is(.cancel-link,.filter-actions a,.actions a,.search-form a,.clear-button) { color: var(--ink); }
+.ssb-work .stats { grid-template-columns: repeat(auto-fit,minmax(min(100%,170px),1fr)); }
+@media(min-width: 1000px) { .ssb.ssb-work { display: grid; grid-template-columns: 230px minmax(0,1fr); } .ssb-work .topbar { position: sticky; top: 0; height: 100vh; overflow-y: auto; } }
+@media(max-width: 999px) { .ssb-work .topbar nav { flex-direction: row; flex-wrap: wrap; } .ssb-work .topbar { border-right: 0; border-bottom: 1px solid #555; } }
+.ssb-work .topbar .admin-nav .admin-logout-button { padding: .6rem; border: 1px solid #777; }
+.ssb-work .card { min-width: 0; overflow-x: auto; }
+.ssb-work .module p,.ssb-work .module span,.ssb-work .stat span,.ssb-work .stat-card h3 { color: var(--muted); }

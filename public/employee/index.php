@@ -262,13 +262,18 @@ function showReservations(array $reservations, array $statuses): void
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Panel pracownika — Sharp Society Barber</title>
     <link rel="stylesheet" href="../css/style-employee-common.css">
+    <link rel="stylesheet" href="../css/style-variables.css">
+    <link rel="stylesheet" href="../css/style-base.css">
+    <link rel="stylesheet" href="../css/style-components.css">
+    <link rel="stylesheet" href="../css/style-layout.css">
+    <link rel="stylesheet" href="../css/style-workspace.css">
 </head>
-<body>
+<body class="ssb ssb-work ssb-employee">
     <header class="topbar">
 
         <h1>Sharp Society Barber</h1>
         <nav>
-            <a href="index.php">Panel główny</a>
+            <a href="index.php" aria-current="page">Panel główny</a>
             <a href="../profile.php">Mój profil</a>
             <a href="reservations.php">Rezerwacje</a>
             
