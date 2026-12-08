@@ -1,0 +1,150 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="2000" height="2700" viewBox="0 0 2000 2700">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#bfc2c4"/>
+    </marker>
+  </defs>
+  <g inkscape:label="01 Tło" inkscape:groupmode="layer" sodipodi:insensitive="true">
+    <rect x="0" y="0" width="2000" height="2700" fill="#101010" stroke="none" stroke-width="2"/>
+  </g>
+  <g inkscape:label="02 Połączenia" inkscape:groupmode="layer">
+    <path d="M670 360 V410" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M670 520 V570" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M670 680 V730" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M670 840 V890" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M670 1000 V1050" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M670 1160 V1210" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M670 1320 V1370" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M670 1500 V1560" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M670 1690 V1750" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M1260 625 H1390" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M1260 1105 H1390" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M1260 1435 H1390" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M1260 1625 H1325 V1480 H1390" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M1260 1805 H1390" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M600 2105 H750" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M1250 2105 H1400" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M350 2160 V2395 H750" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M1000 2160 V2340" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  </g>
+  <g inkscape:label="03 Komponenty" inkscape:groupmode="layer">
+    <g inkscape:label="01 / WEJŚCIE DO PANELU">
+      <rect x="80" y="250" width="1180" height="110" fill="#1b1b1b" stroke="#007d80" stroke-width="3"/>
+      <text x="670.0" y="289" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">01 / WEJŚCIE DO PANELU</text>
+      <text x="670.0" y="322" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Sesja aktywnego klienta • requireRole(client)</text>
+    </g>
+    <g inkscape:label="02 / WYBÓR USŁUGI I BARBERA">
+      <rect x="80" y="410" width="1180" height="110" fill="#1b1b1b" stroke="#007d80" stroke-width="3"/>
+      <text x="670.0" y="449" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">02 / WYBÓR USŁUGI I BARBERA</text>
+      <text x="670.0" y="482" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Dozwolona para z aktywnej oferty</text>
+    </g>
+    <g inkscape:label="03 / GET services.php?api=slots">
+      <rect x="80" y="570" width="1180" height="110" fill="#1b1b1b" stroke="#007d80" stroke-width="3"/>
+      <text x="670.0" y="609" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">03 / GET services.php?api=slots</text>
+      <text x="670.0" y="642" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Grafik + zajęte przedziały + limit klienta</text>
+    </g>
+    <g inkscape:label="04 / WYBÓR DATY I GODZINY">
+      <rect x="80" y="730" width="1180" height="110" fill="#1b1b1b" stroke="#007d80" stroke-width="3"/>
+      <text x="670.0" y="769" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">04 / WYBÓR DATY I GODZINY</text>
+      <text x="670.0" y="802" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">31 dni od dziś • start co 15 min • czas usługi</text>
+    </g>
+    <g inkscape:label="05 / POST api=book">
+      <rect x="80" y="890" width="1180" height="110" fill="#1b1b1b" stroke="#c99436" stroke-width="3"/>
+      <text x="670.0" y="929" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">05 / POST api=book</text>
+      <text x="670.0" y="962" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">CSRF • identyfikatory • data • godzina</text>
+    </g>
+    <g inkscape:label="06 / WALIDACJA ŻĄDANIA">
+      <rect x="80" y="1050" width="1180" height="110" fill="#1b1b1b" stroke="#007d80" stroke-width="3"/>
+      <text x="670.0" y="1089" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">06 / WALIDACJA ŻĄDANIA</text>
+      <text x="670.0" y="1122" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Poprawna para, zakres dat, przyszły termin</text>
+    </g>
+    <g inkscape:label="07 / BEGIN TRANSACTION">
+      <rect x="80" y="1210" width="1180" height="110" fill="#1b1b1b" stroke="#c99436" stroke-width="3"/>
+      <text x="670.0" y="1249" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">07 / BEGIN TRANSACTION</text>
+      <text x="670.0" y="1282" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">FOR UPDATE: najpierw users, potem employees</text>
+    </g>
+    <g inkscape:label="08 / PONOWNA KONTROLA">
+      <rect x="80" y="1370" width="1180" height="130" fill="#1b1b1b" stroke="#c99436" stroke-width="3"/>
+      <text x="670.0" y="1409" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">08 / PONOWNA KONTROLA</text>
+      <text x="670.0" y="1442" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Aktywna para • grafik • kolizja barbera</text>
+      <text x="670.0" y="1471" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Kolizja klienta • maks. 3 przyszłe aktywne wizyty</text>
+    </g>
+    <g inkscape:label="09 / INSERT reservations">
+      <rect x="80" y="1560" width="1180" height="130" fill="#1b1b1b" stroke="#c99436" stroke-width="3"/>
+      <text x="670.0" y="1599" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">09 / INSERT reservations</text>
+      <text x="670.0" y="1632" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">user_id • employee_id • service_id • data i czas</text>
+      <text x="670.0" y="1661" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">status = pending</text>
+    </g>
+    <g inkscape:label="10 / COMMIT">
+      <rect x="80" y="1750" width="1180" height="110" fill="#1b1b1b" stroke="#c99436" stroke-width="3"/>
+      <text x="670.0" y="1789" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">10 / COMMIT</text>
+      <text x="670.0" y="1822" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">JSON success • odświeżenie kalendarza</text>
+    </g>
+    <g inkscape:label="BRAK TERMINÓW">
+      <rect x="1390" y="570" width="530" height="150" fill="#1b1b1b" stroke="#bfc2c4" stroke-width="3"/>
+      <text x="1655.0" y="609" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">BRAK TERMINÓW</text>
+      <text x="1655.0" y="642" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Błąd lub pusta lista.</text>
+      <text x="1655.0" y="671" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Wybierz inną parę / datę.</text>
+    </g>
+    <g inkscape:label="ODRZUCENIE">
+      <rect x="1390" y="1030" width="530" height="150" fill="#1b1b1b" stroke="#c99436" stroke-width="3"/>
+      <text x="1655.0" y="1069" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">ODRZUCENIE</text>
+      <text x="1655.0" y="1102" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">403 / 422 / 409 zależnie</text>
+      <text x="1655.0" y="1131" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">od przyczyny.</text>
+    </g>
+    <g inkscape:label="ROLLBACK">
+      <rect x="1390" y="1370" width="530" height="160" fill="#1b1b1b" stroke="#c99436" stroke-width="3"/>
+      <text x="1655.0" y="1409" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">ROLLBACK</text>
+      <text x="1655.0" y="1442" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Błąd kontroli lub zapisu.</text>
+      <text x="1655.0" y="1471" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">JSON error (409).</text>
+    </g>
+    <g inkscape:label="KLIENT">
+      <rect x="1390" y="1750" width="530" height="110" fill="#1b1b1b" stroke="#007d80" stroke-width="3"/>
+      <text x="1655.0" y="1789" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">KLIENT</text>
+      <text x="1655.0" y="1822" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Komunikat i lista wizyt.</text>
+    </g>
+    <g inkscape:label="pending">
+      <rect x="100" y="2050" width="500" height="110" fill="#1b1b1b" stroke="#c99436" stroke-width="3"/>
+      <text x="350.0" y="2089" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">pending</text>
+      <text x="350.0" y="2122" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Oczekująca</text>
+    </g>
+    <g inkscape:label="confirmed">
+      <rect x="750" y="2050" width="500" height="110" fill="#1b1b1b" stroke="#007d80" stroke-width="3"/>
+      <text x="1000.0" y="2089" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">confirmed</text>
+      <text x="1000.0" y="2122" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Potwierdzona</text>
+    </g>
+    <g inkscape:label="completed">
+      <rect x="1400" y="2050" width="500" height="110" fill="#1b1b1b" stroke="#bfc2c4" stroke-width="3"/>
+      <text x="1650.0" y="2089" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">completed</text>
+      <text x="1650.0" y="2122" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Zakończona</text>
+    </g>
+    <g inkscape:label="cancelled">
+      <rect x="750" y="2340" width="500" height="110" fill="#1b1b1b" stroke="#bfc2c4" stroke-width="3"/>
+      <text x="1000.0" y="2379" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">cancelled</text>
+      <text x="1000.0" y="2412" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Anulowana</text>
+    </g>
+  </g>
+  <g inkscape:label="04 Etykiety" inkscape:groupmode="layer">
+    <text x="675" y="2088" fill="#bfc2c4" font-size="20" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">A / P</text>
+    <text x="1325" y="2088" fill="#bfc2c4" font-size="20" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">A / P</text>
+    <text x="375" y="2320" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">A / P / K*</text>
+    <text x="1020" y="2250" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">A / P / K*</text>
+    <text x="60" y="2520" fill="#bfc2c4" font-size="24" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">A — administrator    P — pracownik (własne wizyty)    K* — klient (własna przyszła wizyta)</text>
+    <text x="60" y="2560" fill="#bfc2c4" font-size="24" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">completed i cancelled są stanami końcowymi. Brak funkcji zmiany terminu istniejącej wizyty.</text>
+  </g>
+  <g inkscape:label="05 Nagłówki" inkscape:groupmode="layer">
+    <text x="60" y="82" fill="#f5f5f3" font-size="58" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">SHARP SOCIETY BARBER</text>
+    <text x="1940" y="48" fill="#bfc2c4" font-size="22" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="end">TECHNICAL DOCUMENTATION</text>
+    <text x="1940" y="82" fill="#c99436" font-size="25" font-family="DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end">SSB / 03</text>
+    <path d="M60 110 H1940" fill="none" stroke="#777" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="60" y="106" width="320" height="8" fill="#007d80" stroke="none" stroke-width="2"/>
+    <text x="60" y="160" fill="#f5f5f3" font-size="38" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">BOOKING FLOW</text>
+    <text x="60" y="195" fill="#bfc2c4" font-size="25" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Od wyboru usługi do zapisu wizyty i zmiany jej statusu</text>
+    <path d="M60 1930 H1940" fill="none" stroke="#777" stroke-width="2" stroke-linejoin="round"/>
+    <text x="60" y="1980" fill="#f5f5f3" font-size="32" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">11 / CYKL ŻYCIA REZERWACJI</text>
+    <path d="M60 2600 H1940" fill="none" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+    <text x="60" y="2650" fill="#bfc2c4" font-size="24" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">SSB / 03     •     Przepływ żądań i stanów</text>
+    <text x="1940" y="2650" fill="#c99436" font-size="28" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="end">03</text>
+  </g>
+</svg>

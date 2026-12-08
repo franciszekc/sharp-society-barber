@@ -1,0 +1,177 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="2000" height="2350" viewBox="0 0 2000 2350">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#bfc2c4"/>
+    </marker>
+  </defs>
+  <g inkscape:label="01 Tło" inkscape:groupmode="layer" sodipodi:insensitive="true">
+    <rect x="0" y="0" width="2000" height="2350" fill="#101010" stroke="none" stroke-width="2"/>
+  </g>
+  <g inkscape:label="01b Warstwy architektury" inkscape:groupmode="layer">
+    <g inkscape:label="01A / GOŚĆ">
+      <rect x="60" y="240" width="390" height="220" fill="#151717" stroke="#bfc2c4" stroke-width="2"/>
+      <text x="80" y="275" fill="#bfc2c4" font-size="24" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">01A / GOŚĆ</text>
+    </g>
+    <g inkscape:label="01B / UŻYTKOWNICY — tabela users">
+      <rect x="480" y="240" width="1460" height="220" fill="#151717" stroke="#bfc2c4" stroke-width="2"/>
+      <text x="500" y="275" fill="#bfc2c4" font-size="24" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">01B / UŻYTKOWNICY — tabela users</text>
+    </g>
+    <g inkscape:label="02 / PRESENTATION LAYER — BROWSER">
+      <rect x="60" y="520" width="1880" height="325" fill="#151717" stroke="#007d80" stroke-width="2"/>
+      <text x="80" y="555" fill="#bfc2c4" font-size="24" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">02 / PRESENTATION LAYER — BROWSER</text>
+    </g>
+    <g inkscape:label="03 / APPLICATION LAYER — APACHE + PHP">
+      <rect x="60" y="925" width="1880" height="850" fill="#151717" stroke="#bfc2c4" stroke-width="2"/>
+      <text x="80" y="960" fill="#bfc2c4" font-size="24" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">03 / APPLICATION LAYER — APACHE + PHP</text>
+    </g>
+    <g inkscape:label="04 / DATA LAYER — MYSQL / INNODB">
+      <rect x="60" y="1855" width="1880" height="340" fill="#151717" stroke="#c99436" stroke-width="2"/>
+      <text x="80" y="1890" fill="#bfc2c4" font-size="24" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">04 / DATA LAYER — MYSQL / INNODB</text>
+    </g>
+  </g>
+  <g inkscape:label="02 Połączenia" inkscape:groupmode="layer">
+    <path d="M255 415 V590" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M730 415 V590" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M1210 415 V590" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M1690 415 V590" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M300 705 V725 H1000 V745" fill="none" stroke="#bfc2c4" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M765 705 V725 H1000 V745" fill="none" stroke="#bfc2c4" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M1230 705 V725 H1000 V745" fill="none" stroke="#bfc2c4" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M1695 705 V725 H1000 V745" fill="none" stroke="#bfc2c4" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M1000 845 V925" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+    <path d="M310 1105 V1175" fill="none" stroke="#c99436" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+    <path d="M770 1105 V1175" fill="none" stroke="#c99436" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+    <path d="M1230 1105 V1175" fill="none" stroke="#c99436" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+    <path d="M1690 1105 V1175" fill="none" stroke="#c99436" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+    <path d="M310 1320 V1390" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M770 1320 V1390" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M1230 1320 V1390" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M1690 1320 V1390" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M1000 1510 V1580" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M1000 1695 V1855" fill="none" stroke="#bfc2c4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <path d="M1900 1245 H1920 V1635 H1500" stroke="#bfc2c4" stroke-width="3" fill="none" marker-end="url(#arrow)"/></g>
+  <g inkscape:label="03 Komponenty" inkscape:groupmode="layer">
+    <g inkscape:label="Gość">
+      <rect x="85" y="305" width="340" height="110" fill="#1b1b1b" stroke="#bfc2c4" stroke-width="3"/>
+      <text x="255.0" y="344" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">Gość</text>
+      <text x="255.0" y="377" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Bez konta / sesji roli</text>
+    </g>
+    <g inkscape:label="Klient">
+      <rect x="510" y="305" width="440" height="110" fill="#1b1b1b" stroke="#bfc2c4" stroke-width="3"/>
+      <text x="730.0" y="344" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">Klient</text>
+      <text x="730.0" y="377" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">role = client</text>
+    </g>
+    <g inkscape:label="Pracownik">
+      <rect x="990" y="305" width="440" height="110" fill="#1b1b1b" stroke="#bfc2c4" stroke-width="3"/>
+      <text x="1210.0" y="344" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">Pracownik</text>
+      <text x="1210.0" y="377" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">role = employee</text>
+    </g>
+    <g inkscape:label="Administrator">
+      <rect x="1470" y="305" width="440" height="110" fill="#1b1b1b" stroke="#bfc2c4" stroke-width="3"/>
+      <text x="1690.0" y="344" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">Administrator</text>
+      <text x="1690.0" y="377" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">role = admin</text>
+    </g>
+    <g inkscape:label="Strona publiczna">
+      <rect x="85" y="590" width="435" height="115" fill="#1b1b1b" stroke="#bfc2c4" stroke-width="3"/>
+      <text x="302.5" y="629" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">Strona publiczna</text>
+      <text x="302.5" y="662" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">index / login / register</text>
+    </g>
+    <g inkscape:label="Panel klienta">
+      <rect x="550" y="590" width="435" height="115" fill="#1b1b1b" stroke="#bfc2c4" stroke-width="3"/>
+      <text x="767.5" y="629" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">Panel klienta</text>
+      <text x="767.5" y="662" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Usługi i rezerwacje</text>
+    </g>
+    <g inkscape:label="Panel pracownika">
+      <rect x="1015" y="590" width="435" height="115" fill="#1b1b1b" stroke="#bfc2c4" stroke-width="3"/>
+      <text x="1232.5" y="629" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">Panel pracownika</text>
+      <text x="1232.5" y="662" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Własne wizyty</text>
+    </g>
+    <g inkscape:label="Panel administratora">
+      <rect x="1480" y="590" width="435" height="115" fill="#1b1b1b" stroke="#bfc2c4" stroke-width="3"/>
+      <text x="1697.5" y="629" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">Panel administratora</text>
+      <text x="1697.5" y="662" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Zarządzanie salonem</text>
+    </g>
+    <g inkscape:label="HTML  •  CSS  •  JavaScript">
+      <rect x="350" y="745" width="1300" height="75" fill="#1b1b1b" stroke="#bfc2c4" stroke-width="3"/>
+      <text x="1000.0" y="784" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">HTML  •  CSS  •  JavaScript</text>
+    </g>
+    <g inkscape:label="AUTHENTICATION &amp; SECURITY">
+      <rect x="100" y="990" width="1800" height="115" fill="#1b1b1b" stroke="#c99436" stroke-width="3"/>
+      <text x="1000.0" y="1029" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">AUTHENTICATION &amp; SECURITY</text>
+      <text x="1000.0" y="1062" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Sesje • role • aktywność konta • walidacja • CSRF w chronionych operacjach</text>
+    </g>
+    <g inkscape:label="Konta">
+      <rect x="100" y="1175" width="420" height="145" fill="#1b1b1b" stroke="#007d80" stroke-width="3"/>
+      <text x="310.0" y="1214" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">Konta</text>
+      <text x="310.0" y="1247" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">login / register</text>
+      <text x="310.0" y="1276" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">profile / chgpasswd</text>
+    </g>
+    <g inkscape:label="Rezerwacje">
+      <rect x="560" y="1175" width="420" height="145" fill="#1b1b1b" stroke="#007d80" stroke-width="3"/>
+      <text x="770.0" y="1214" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">Rezerwacje</text>
+      <text x="770.0" y="1247" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">services.php — API</text>
+      <text x="770.0" y="1276" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">reservations / cancel</text>
+    </g>
+    <g inkscape:label="Oferta">
+      <rect x="1020" y="1175" width="420" height="145" fill="#1b1b1b" stroke="#007d80" stroke-width="3"/>
+      <text x="1230.0" y="1214" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">Oferta</text>
+      <text x="1230.0" y="1247" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Kategorie i usługi</text>
+      <text x="1230.0" y="1276" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Przypisania barberów</text>
+    </g>
+    <g inkscape:label="Pracownicy">
+      <rect x="1480" y="1175" width="420" height="145" fill="#1b1b1b" stroke="#007d80" stroke-width="3"/>
+      <text x="1690.0" y="1214" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">Pracownicy</text>
+      <text x="1690.0" y="1247" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Profile i grafik</text>
+      <text x="1690.0" y="1276" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Dostępność</text>
+    </g>
+    <g inkscape:label="WSPÓLNA LOGIKA — includes/">
+      <rect x="100" y="1390" width="1800" height="120" fill="#1b1b1b" stroke="#007d80" stroke-width="3"/>
+      <text x="1000.0" y="1429" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">WSPÓLNA LOGIKA — includes/</text>
+      <text x="1000.0" y="1462" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">auth.php  •  booking-rules.php  •  profile-functions.php  •  admin-nav.php</text>
+    </g>
+    <g inkscape:label="config/database.php">
+      <rect x="500" y="1580" width="1000" height="115" fill="#1b1b1b" stroke="#c99436" stroke-width="3"/>
+      <text x="1000.0" y="1619" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">config/database.php</text>
+      <text x="1000.0" y="1652" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Połączenie PDO • obsługa błędu połączenia</text>
+    </g>
+    <g inkscape:label="sharp_society_barber">
+      <rect x="100" y="1920" width="1800" height="110" fill="#1b1b1b" stroke="#c99436" stroke-width="3"/>
+      <text x="1000.0" y="1959" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">sharp_society_barber</text>
+      <text x="1000.0" y="1992" fill="#bfc2c4" font-size="23" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">utf8mb4_polish_ci • klucze obce • indeksy • transakcje</text>
+    </g>
+    <g inkscape:label="users">
+      <rect x="100" y="2060" width="420" height="65" fill="#1b1b1b" stroke="#bfc2c4" stroke-width="3"/>
+      <text x="310.0" y="2099" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">users</text>
+    </g>
+    <g inkscape:label="employees">
+      <rect x="550" y="2060" width="420" height="65" fill="#1b1b1b" stroke="#bfc2c4" stroke-width="3"/>
+      <text x="760.0" y="2099" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">employees</text>
+    </g>
+    <g inkscape:label="services">
+      <rect x="1000" y="2060" width="420" height="65" fill="#1b1b1b" stroke="#bfc2c4" stroke-width="3"/>
+      <text x="1210.0" y="2099" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">services</text>
+    </g>
+    <g inkscape:label="reservations">
+      <rect x="1450" y="2060" width="420" height="65" fill="#1b1b1b" stroke="#bfc2c4" stroke-width="3"/>
+      <text x="1660.0" y="2099" fill="#f5f5f3" font-size="30" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="middle">reservations</text>
+    </g>
+  </g>
+  <g inkscape:label="04 Etykiety" inkscape:groupmode="layer">
+    <text x="1020" y="885" fill="#bfc2c4" font-size="24" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">HTTP / HTTPS · GET / POST · AJAX / JSON</text>
+    <text x="1020" y="1820" fill="#bfc2c4" font-size="24" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">SQL / wyniki zapytań</text>
+    <text x="1000" y="2170" fill="#bfc2c4" font-size="24" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">Pozostałe tabele: service_categories · employee_services · employee_availability</text>
+  </g>
+  <g inkscape:label="05 Nagłówki" inkscape:groupmode="layer">
+    <text x="60" y="82" fill="#f5f5f3" font-size="58" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">SHARP SOCIETY BARBER</text>
+    <text x="1940" y="48" fill="#bfc2c4" font-size="22" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="end">TECHNICAL DOCUMENTATION</text>
+    <text x="1940" y="82" fill="#c99436" font-size="25" font-family="DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end">SSB / 02</text>
+    <path d="M60 110 H1940" fill="none" stroke="#777" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="60" y="106" width="320" height="8" fill="#007d80" stroke="none" stroke-width="2"/>
+    <text x="60" y="160" fill="#f5f5f3" font-size="38" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">SYSTEM ARCHITECTURE</text>
+    <text x="60" y="195" fill="#bfc2c4" font-size="25" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Architektura aplikacji i komunikacja pomiędzy komponentami</text>
+    <path d="M60 2240 H1940" fill="none" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+    <text x="60" y="2290" fill="#bfc2c4" font-size="24" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Linia ciągła: przepływ / zależność     •     Złota przerywana: kontrola przekrojowa</text>
+    <text x="1940" y="2290" fill="#c99436" font-size="28" font-family="Barlow, DejaVu Sans, sans-serif" font-weight="700" text-anchor="end">02</text>
+  </g>
+</svg>

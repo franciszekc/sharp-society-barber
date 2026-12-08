@@ -1,0 +1,4863 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="4800"
+   height="4000"
+   viewBox="0 0 1270 1058.3333"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="project-structure.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#101010"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showguides="true"
+     inkscape:zoom="0.13354167"
+     inkscape:cx="2066.7707"
+     inkscape:cy="1965.6786"
+     inkscape:window-width="1291"
+     inkscape:window-height="991"
+     inkscape:window-x="611"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer5">
+    <sodipodi:guide
+       position="15.875,203.88122"
+       orientation="-1,0"
+       id="guide1"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
+    <sodipodi:guide
+       position="89.532567,365.125"
+       orientation="0,1"
+       id="guide2"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
+    <sodipodi:guide
+       position="1254.125,841.04343"
+       orientation="-1,0"
+       id="guide3"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
+    <sodipodi:guide
+       position="213.12643,15.875"
+       orientation="0,1"
+       id="guide4"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="01 Tło"
+     inkscape:groupmode="layer"
+     id="layer1"
+     sodipodi:insensitive="true">
+    <rect
+       style="fill:#101010;fill-opacity:1;stroke:none;stroke-width:1.86911"
+       id="rect4"
+       width="1270"
+       height="1058.3334"
+       x="-5.5511151e-17"
+       y="-5.5511151e-17"
+       inkscape:label="rect4" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="02 Połączenia">
+    <g
+       id="g34"
+       inkscape:label="root tree"
+       style="stroke-width:0.529167;stroke-dasharray:none"
+       transform="matrix(1.0003218,0,0,1,-0.02131429,0)">
+      <path
+         style="stroke-width:0.529167;stroke-dasharray:none;fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-opacity:1"
+         d="m 1198.2882,175.16176 v 10.00925"
+         id="path184"
+         transform="matrix(0.9996783,0,0,1,0.55030196,0)" />
+      <path
+         style="stroke-width:0.529167;stroke-dasharray:none;fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-opacity:1"
+         d="m 1198.2415,254.53413 v 9.96247"
+         id="path185"
+         transform="matrix(0.9996783,0,0,1,0.55030196,0)" />
+      <path
+         style="stroke-width:0.529167;stroke-dasharray:none;fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-opacity:1"
+         d="m 1153.0128,166.92986 h -5.2619"
+         id="path186"
+         transform="matrix(0.9996783,0,0,1,0.55030196,0)" />
+      <path
+         style="stroke-width:0.529167;stroke-dasharray:none;fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-opacity:1"
+         d="m 1153.0211,246.36015 h -5.2586"
+         id="path187"
+         transform="matrix(0.9996783,0,0,1,0.55030196,0)" />
+      <path
+         style="stroke-width:0.529167;stroke-dasharray:none;fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-opacity:1"
+         d="m 1147.6963,246.59166 v -101.6"
+         id="path188"
+         transform="matrix(0.9996783,0,0,1,0.55030196,0)" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         d="M 66.191306,158.85913 V 145.25818"
+         id="path28"
+         inkscape:label="r - con" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         d="m 293.23654,158.85913 v -13.4196"
+         id="path29"
+         inkscape:label="r - db" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         d="m 520.82583,158.85913 v -13.4196"
+         id="path30"
+         inkscape:label="r - inc" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         d="m 748.05243,158.85913 v -13.4196"
+         id="path31"
+         inkscape:label="r - pub" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         d="m 975.82306,158.85913 v -13.4196"
+         id="path32"
+         inkscape:label="r - doc" />
+      <g
+         id="g36"
+         inkscape:label="root"
+         style="stroke-width:0.529167;stroke-dasharray:none">
+        <path
+           style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           d="M 634.99999,132.46264 V 145.5422"
+           id="path35" />
+        <path
+           style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.511958;stroke-dasharray:none;stroke-opacity:1"
+           d="M 66.038973,145.15751 H 1147.8367"
+           id="path36" />
+      </g>
+    </g>
+    <g
+       id="g17"
+       inkscape:label="config tree">
+      <path
+         style="fill:none;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         d="m 68.905109,222.52961 v 10.16633"
+         id="path17"
+         inkscape:label="f db - e db" />
+      <path
+         style="fill:none;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         d="m 19.364433,192.83748 v 21.13951 h 6.616182"
+         id="path16"
+         inkscape:label="config - f db" />
+    </g>
+    <g
+       id="g81"
+       inkscape:label="database tree"
+       transform="translate(227.80625,159.01458)"
+       style="stroke-width:0.52916666;stroke-dasharray:none">
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.52916666;stroke-dasharray:none;stroke-opacity:1"
+         d="M 26.002609,55.432767 H 20.900191"
+         id="path73" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.52916666;stroke-dasharray:none;stroke-opacity:1"
+         d="M 26.148392,135.0305 H 20.900191"
+         id="path74" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.52916666;stroke-dasharray:none;stroke-opacity:1"
+         d="M 26.002609,214.48244 H 20.900191"
+         id="path75" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.52916666;stroke-dasharray:none;stroke-opacity:1"
+         d="M 21.045974,34.00261 V 214.48244"
+         id="path76" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.536103;stroke-dasharray:none;stroke-opacity:1"
+         d="M 71.341241,63.690878 V 73.716077"
+         id="path77" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         d="m 71.447815,143.17739 v 9.89611"
+         id="path79" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.536085;stroke-dasharray:none;stroke-opacity:1"
+         d="M 71.550897,222.55239 V 232.6031"
+         id="path81" />
+    </g>
+    <g
+       id="g128"
+       inkscape:label="includes tree"
+       transform="translate(227.80625,159.01458)">
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         d="m 253.60412,55.334745 h -5.16609"
+         id="path120" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         d="m 253.60412,134.92768 h -5.16609"
+         id="path121" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         d="m 253.64791,214.25797 h -5.20988"
+         id="path122" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         d="m 253.60412,293.67578 h -5.16609"
+         id="path123" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         d="M 299.00451,63.521699 V 73.766336"
+         id="path124" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         d="m 299.04827,143.15842 v 9.93817"
+         id="path125" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         d="m 299.04827,222.53247 v 9.93817"
+         id="path126" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         d="m 299.00451,301.86273 v 10.02575"
+         id="path127" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         d="M 248.35088,293.86252 V 33.838521"
+         id="path128" />
+    </g>
+    <g
+       id="g168"
+       inkscape:label="docs tree">
+      <g
+         id="g169"
+         inkscape:label="diagram tree">
+        <path
+           style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           d="m 719.2973,103.18683 h -5.20989"
+           id="path158"
+           transform="translate(227.80625,159.01458)" />
+        <path
+           style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           d="m 719.34108,158.7005 h -5.25367"
+           id="path159"
+           transform="translate(227.80625,159.01458)" />
+        <path
+           style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           d="m 719.2973,214.25797 h -5.20989"
+           id="path160"
+           transform="translate(227.80625,159.01458)" />
+        <path
+           style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           d="m 774.9687,111.39908 v 9.99927"
+           id="path163"
+           transform="translate(227.80625,159.01458)" />
+        <path
+           style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           d="m 774.9687,166.96777 v 9.9064"
+           id="path164"
+           transform="translate(227.80625,159.01458)" />
+        <path
+           style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           d="m 774.9687,222.50551 v 9.96831"
+           id="path165"
+           transform="translate(227.80625,159.01458)" />
+        <path
+           style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           d="M 941.85061,373.5021 V 240.16819"
+           id="path162" />
+      </g>
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         d="m 936.59192,223.24218 h -5.15938"
+         id="path168" />
+      <path
+         style="fill:#bfc2c4;stroke:#bfc2c4;stroke-width:0.529167"
+         d="M 931.29879,223.45567 V 192.80932"
+         id="path1" />
+    </g>
+    <g
+       inkscape:label="public tree"
+       transform="scale(0.26458333333333334)"
+       id="g92">
+      <path
+         d="M2650 2010.8931 H2680.12 M2890.06 2041.9962 V2079.79"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path2" />
+      <path
+         d="M2650 1770.9431 H2680.12 M2890.06 1802.0462 V1839.84"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path3" />
+      <path
+         d="M2650 1530.9831000000001 H2680.12 M2890.06 1562.0862000000002 V1599.88"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path4" />
+      <path
+         d="M2650 1291.0231 H2680.12 M2890.06 1322.1262000000002 V1359.92"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path5" />
+      <path
+         d="M2650 1051.0631 H2680.12 M2890.06 1082.1662000000001 V1119.96"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path6" />
+      <path
+         d="M2650 810.1031 H2680.12 M2890.06 841.2062 V879.0"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path7" />
+      <path
+         d="M2650 729 V2350 H410 M2650 2350 H3030"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path8" />
+      <path
+         d="M410.0 2350 V2400"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path10" />
+      <path
+         d="M70 2532 H85"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path11" />
+      <path
+         d="M70 2644 H85"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path12" />
+      <path
+         d="M70 2756 H85"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path13" />
+      <path
+         d="M70 2868 H85"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path14" />
+      <path
+         d="M70 2980 H85"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path15" />
+      <path
+         d="M70 3092 H85"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path18" />
+      <path
+         d="M70 3204 H85"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path19" />
+      <path
+         d="M70 3316 H85"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path20" />
+      <path
+         d="M70 2485 V3316"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path21" />
+      <path
+         d="M1160.0 2350 V2400"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path22" />
+      <path
+         d="M820 2532 H835"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path23" />
+      <path
+         d="M820 2644 H835"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path24" />
+      <path
+         d="M820 2756 H835"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path25" />
+      <path
+         d="M820 2868 H835"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path26" />
+      <path
+         d="M820 2485 V2868"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path27" />
+      <path
+         d="M1910.0 2350 V2400"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path33" />
+      <path
+         d="M1570 2532 H1585"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path34" />
+      <path
+         d="M1570 2644 H1585"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path37" />
+      <path
+         d="M1570 2485 V2644"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path38" />
+      <path
+         d="M3030.0 2350 V2400"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path39" />
+      <path
+         d="M2322 2485 V3533"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path40" />
+      <path
+         d="M3032 2485 V3533"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path41" />
+      <path
+         d="M2322 2537 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path42" />
+      <path
+         d="M3032 2537 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path43" />
+      <path
+         d="M2322 2620 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path44" />
+      <path
+         d="M3032 2620 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path45" />
+      <path
+         d="M2322 2703 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path46" />
+      <path
+         d="M3032 2703 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path47" />
+      <path
+         d="M2322 2786 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path48" />
+      <path
+         d="M3032 2786 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path49" />
+      <path
+         d="M2322 2869 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path50" />
+      <path
+         d="M3032 2869 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path51" />
+      <path
+         d="M2322 2952 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path52" />
+      <path
+         d="M3032 2952 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path53" />
+      <path
+         d="M2322 3035 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path54" />
+      <path
+         d="M3032 3035 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path55" />
+      <path
+         d="M2322 3118 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path56" />
+      <path
+         d="M3032 3118 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path57" />
+      <path
+         d="M2322 3201 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path58" />
+      <path
+         d="M3032 3201 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path59" />
+      <path
+         d="M2322 3284 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path60" />
+      <path
+         d="M3032 3284 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path61" />
+      <path
+         d="M2322 3367 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path62" />
+      <path
+         d="M3032 3367 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path63" />
+      <path
+         d="M2322 3450 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path64" />
+      <path
+         d="M3032 3450 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path65" />
+      <path
+         d="M2322 3533 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path66" />
+      <path
+         d="M3032 3533 h13"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path67" />
+      <path
+         d="M785 2350 V3052 H810"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path68" />
+      <path
+         d="M820 3142 H835"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path69" />
+      <path
+         d="M820 3209 H835"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path70" />
+      <path
+         d="M820 3276 H835"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path71" />
+      <path
+         d="M820 3343 H835"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path72" />
+      <path
+         d="M820 3410 H835"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path78" />
+      <path
+         d="M820 3477 H835"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path80" />
+      <path
+         d="M820 3095 V3477"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path82" />
+      <path
+         d="M1535 2350 V2872 H1560"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path83" />
+      <path
+         d="M1570 2959 H1585"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path84" />
+      <path
+         d="M1595 3019 H1610"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path85" />
+      <path
+         d="M1595 3074 H1610"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path86" />
+      <path
+         d="M1595 3129 H1610"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path87" />
+      <path
+         d="M1570 3184 H1585"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path88" />
+      <path
+         d="M1595 3244 H1610"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path89" />
+      <path
+         d="M1570 3299 H1585"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path90" />
+      <path
+         d="M1595 3359 H1610"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path91" />
+      <path
+         d="M1570 2915 V3359"
+         fill="none"
+         stroke="#bfc2c4"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path92" />
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="03 Katalogi">
+    <g
+       id="g01"
+       inkscape:label="root"
+       transform="translate(296.33333)">
+      <rect
+         style="fill:#1c1c1c;fill-opacity:1;stroke:#f5f5f3;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         id="rect1"
+         width="211.66667"
+         height="39.6875"
+         x="232.83333"
+         y="92.604164" />
+      <rect
+         style="fill:#007d80;fill-opacity:1;stroke:none;stroke-width:0.0745003;stroke-dasharray:none;stroke-opacity:1"
+         id="rect2"
+         width="2.6458333"
+         height="39.6875"
+         x="232.83333"
+         y="92.604164" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:6.35px;font-family:barlow;-inkscape-font-specification:'barlow Medium';writing-mode:lr-tb;direction:ltr;fill:#bfc2c4;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         x="272.00012"
+         y="103.71455"
+         id="text3"><tspan
+           sodipodi:role="line"
+           id="tspan3"
+           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:6.35px;font-family:barlow;-inkscape-font-specification:'barlow Medium';fill:#bfc2c4;fill-opacity:1;stroke-width:0.529167"
+           x="272.00012"
+           y="103.71455">ROOT DIRECTORY</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.5833px;font-family:Consolas;-inkscape-font-specification:'Consolas Bold';writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         x="271.71469"
+         y="117.31581"
+         id="text5"><tspan
+           sodipodi:role="line"
+           id="tspan5"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.5833px;font-family:Consolas;-inkscape-font-specification:'Consolas Bold';fill:#f5f5f3;fill-opacity:1;stroke-width:0.529167"
+           x="271.71469"
+           y="117.31581">sharp-society-barber/</tspan></text>
+      <path
+         style="fill:none;fill-opacity:1;stroke:#f5f5f3;stroke-width:0.853583;stroke-dasharray:none;stroke-opacity:1"
+         d="m 243.84346,119.95863 v -15.02142 h 6.32831 l 2.61726,2.63465 h 11.36751 v 12.38677 z"
+         id="path93" />
+    </g>
+    <g
+       id="g02"
+       inkscape:label="01 config">
+      <rect
+         style="fill:#171c1c;fill-opacity:1;stroke:#007d80;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         id="rect7"
+         width="99.383148"
+         height="33.237316"
+         x="16.45426"
+         y="159.32927" />
+      <path
+         style="fill:none;fill-opacity:1;stroke:#007d80;stroke-width:0.79375;stroke-dasharray:none;stroke-opacity:1"
+         d="m 21.48676,179.59658 v -11.26607 h 4.746234 l 1.962945,1.97599 h 8.525634 v 9.29008 z"
+         id="path5-8" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.99583px;font-family:Consolas;-inkscape-font-specification:'Consolas Bold';writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.79375;stroke-dasharray:none;stroke-opacity:1"
+         x="42.146008"
+         y="172.14815"
+         id="text8"><tspan
+           sodipodi:role="line"
+           id="tspan8"
+           style="font-size:8.99583px;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.79375"
+           x="42.146008"
+           y="172.14815">config/</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#bfc2c4;fill-opacity:1;stroke:none;stroke-width:0.79375;stroke-dasharray:none;stroke-opacity:1"
+         x="41.736435"
+         y="183.10225"
+         id="text9"><tspan
+           sodipodi:role="line"
+           id="tspan9"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:barlow;-inkscape-font-specification:barlow;fill:#bfc2c4;fill-opacity:1;stroke-width:0.79375"
+           x="41.736435"
+           y="183.10225">Konfiguracja</tspan></text>
+    </g>
+    <g
+       id="g13"
+       inkscape:label="02 database"
+       transform="translate(227.22699)">
+      <rect
+         style="fill:#171c1c;fill-opacity:1;stroke:#007d80;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         id="rect3"
+         width="99.383148"
+         height="33.237316"
+         x="16.45426"
+         y="159.32927" />
+      <path
+         style="fill:none;fill-opacity:1;stroke:#007d80;stroke-width:0.79375;stroke-dasharray:none;stroke-opacity:1"
+         d="m 21.48676,179.59658 v -11.26607 h 4.746234 l 1.962945,1.97599 h 8.525634 v 9.29008 z"
+         id="path94" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.99583px;font-family:Consolas;-inkscape-font-specification:'Consolas Bold';writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.79375;stroke-dasharray:none;stroke-opacity:1"
+         x="42.146008"
+         y="172.14815"
+         id="text10"><tspan
+           sodipodi:role="line"
+           id="tspan10"
+           style="font-size:8.99583px;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.79375"
+           x="42.146008"
+           y="172.14815">database/</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#bfc2c4;fill-opacity:1;stroke:none;stroke-width:0.79375;stroke-dasharray:none;stroke-opacity:1"
+         x="41.736435"
+         y="183.10225"
+         id="text12"><tspan
+           sodipodi:role="line"
+           id="tspan12"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:barlow;-inkscape-font-specification:barlow;fill:#bfc2c4;fill-opacity:1;stroke-width:0.79375"
+           x="41.736435"
+           y="183.10225">Baza danych</tspan></text>
+    </g>
+    <g
+       id="g18"
+       inkscape:label="03 includes"
+       transform="translate(454.76865)">
+      <rect
+         style="fill:#171c1c;fill-opacity:1;stroke:#007d80;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         id="rect14"
+         width="99.383148"
+         height="33.237316"
+         x="16.45426"
+         y="159.32927" />
+      <path
+         style="fill:none;fill-opacity:1;stroke:#007d80;stroke-width:0.79375;stroke-dasharray:none;stroke-opacity:1"
+         d="m 21.48676,179.59658 v -11.26607 h 4.746234 l 1.962945,1.97599 h 8.525634 v 9.29008 z"
+         id="path95" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.99583px;font-family:Consolas;-inkscape-font-specification:'Consolas Bold';writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.79375;stroke-dasharray:none;stroke-opacity:1"
+         x="42.146008"
+         y="172.14815"
+         id="text17"><tspan
+           sodipodi:role="line"
+           id="tspan17"
+           style="font-size:8.99583px;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.79375"
+           x="42.146008"
+           y="172.14815">includes/</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#bfc2c4;fill-opacity:1;stroke:none;stroke-width:0.79375;stroke-dasharray:none;stroke-opacity:1"
+         x="41.736435"
+         y="183.10225"
+         id="text18"><tspan
+           sodipodi:role="line"
+           id="tspan18"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:barlow;-inkscape-font-specification:barlow;fill:#bfc2c4;fill-opacity:1;stroke-width:0.79375"
+           x="41.736435"
+           y="183.10225">Wspólna logika</tspan></text>
+    </g>
+    <g
+       id="g24"
+       inkscape:label="04 public"
+       transform="translate(682.31032)">
+      <rect
+         style="fill:#171c1c;fill-opacity:1;stroke:#007d80;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         id="rect22"
+         width="99.383148"
+         height="33.237316"
+         x="16.45426"
+         y="159.32927" />
+      <path
+         style="fill:none;fill-opacity:1;stroke:#007d80;stroke-width:0.79375;stroke-dasharray:none;stroke-opacity:1"
+         d="m 21.48676,179.59658 v -11.26607 h 4.746234 l 1.962945,1.97599 h 8.525634 v 9.29008 z"
+         id="path96" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.99583px;font-family:Consolas;-inkscape-font-specification:'Consolas Bold';writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.79375;stroke-dasharray:none;stroke-opacity:1"
+         x="42.146008"
+         y="172.14815"
+         id="text23"><tspan
+           sodipodi:role="line"
+           id="tspan23"
+           style="font-size:8.99583px;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.79375"
+           x="42.146008"
+           y="172.14815">public/</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#bfc2c4;fill-opacity:1;stroke:none;stroke-width:0.79375;stroke-dasharray:none;stroke-opacity:1"
+         x="41.736435"
+         y="183.10225"
+         id="text24"><tspan
+           sodipodi:role="line"
+           id="tspan24"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:barlow;-inkscape-font-specification:barlow;fill:#bfc2c4;fill-opacity:1;stroke-width:0.79375"
+           x="41.736435"
+           y="183.10225">Warstwa publiczna</tspan></text>
+    </g>
+    <g
+       id="g22"
+       inkscape:label="05 docs"
+       transform="translate(909.85198)">
+      <rect
+         style="fill:#171c1c;fill-opacity:1;stroke:#007d80;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         id="rect20"
+         width="99.383148"
+         height="33.237316"
+         x="16.45426"
+         y="159.32927" />
+      <path
+         style="fill:none;fill-opacity:1;stroke:#007d80;stroke-width:0.79375;stroke-dasharray:none;stroke-opacity:1"
+         d="m 21.48676,179.59658 v -11.26607 h 4.746234 l 1.962945,1.97599 h 8.525634 v 9.29008 z"
+         id="path97" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.99583px;font-family:Consolas;-inkscape-font-specification:'Consolas Bold';writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.79375;stroke-dasharray:none;stroke-opacity:1"
+         x="42.146008"
+         y="172.14815"
+         id="text21"><tspan
+           sodipodi:role="line"
+           id="tspan21"
+           style="font-size:8.99583px;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.79375"
+           x="42.146008"
+           y="172.14815">docs/</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#bfc2c4;fill-opacity:1;stroke:none;stroke-width:0.79375;stroke-dasharray:none;stroke-opacity:1"
+         x="41.736435"
+         y="183.10225"
+         id="text22"><tspan
+           sodipodi:role="line"
+           id="tspan22"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:barlow;-inkscape-font-specification:barlow;fill:#bfc2c4;fill-opacity:1;stroke-width:0.79375"
+           x="41.736435"
+           y="183.10225">Dokumentacja</tspan></text>
+    </g>
+    <g
+       id="g130"
+       inkscape:label="05 diagrams"
+       transform="translate(920.43531,47.310311)">
+      <rect
+         style="fill:#171c1c;fill-opacity:1;stroke:#007d80;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+         id="rect128"
+         width="99.383148"
+         height="33.237316"
+         x="16.45426"
+         y="159.32927" />
+      <path
+         style="fill:none;fill-opacity:1;stroke:#007d80;stroke-width:0.79375;stroke-dasharray:none;stroke-opacity:1"
+         d="m 21.48676,179.59658 v -11.26607 h 4.746234 l 1.962945,1.97599 h 8.525634 v 9.29008 z"
+         id="path129" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.99583px;font-family:Consolas;-inkscape-font-specification:'Consolas Bold';writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.79375;stroke-dasharray:none;stroke-opacity:1"
+         x="42.146008"
+         y="172.14815"
+         id="text129"><tspan
+           sodipodi:role="line"
+           id="tspan129"
+           style="font-size:8.99583px;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.79375"
+           x="42.146008"
+           y="172.14815">diagram/</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#bfc2c4;fill-opacity:1;stroke:none;stroke-width:0.79375;stroke-dasharray:none;stroke-opacity:1"
+         x="41.736435"
+         y="183.10225"
+         id="text130"><tspan
+           sodipodi:role="line"
+           id="tspan130"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:barlow;-inkscape-font-specification:barlow;fill:#bfc2c4;fill-opacity:1;stroke-width:0.79375"
+           x="41.736435"
+           y="183.10225">Diagramy techniczne</tspan></text>
+    </g>
+    <g
+       inkscape:label="04 public"
+       transform="scale(0.26458333333333334)"
+       id="g113">
+      <g
+         inkscape:label="admin"
+         id="g99">
+        <rect
+           x="60"
+           y="2400"
+           width="700"
+           height="85"
+           fill="#171c1c"
+           stroke="#007d80"
+           stroke-width="2"
+           id="rect97" />
+        <path
+           d="M75 2423 h20 l8 8 h28 v32 h-56 z"
+           fill="none"
+           stroke="#007d80"
+           stroke-width="3"
+           stroke-linejoin="round"
+           id="path98" />
+        <text
+           x="146"
+           y="2435"
+           fill="#f5f5f3"
+           font-size="31"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="700"
+           text-anchor="start"
+           id="text98">admin/</text>
+        <text
+           x="146"
+           y="2464"
+           fill="#bfc2c4"
+           font-size="23"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text99">Zarządzanie salonem</text>
+      </g>
+      <g
+         inkscape:label="client"
+         id="g101">
+        <rect
+           x="810"
+           y="2400"
+           width="700"
+           height="85"
+           fill="#171c1c"
+           stroke="#007d80"
+           stroke-width="2"
+           id="rect99" />
+        <path
+           d="M825 2423 h20 l8 8 h28 v32 h-56 z"
+           fill="none"
+           stroke="#007d80"
+           stroke-width="3"
+           stroke-linejoin="round"
+           id="path99" />
+        <text
+           x="896"
+           y="2435"
+           fill="#f5f5f3"
+           font-size="31"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="700"
+           text-anchor="start"
+           id="text100">client/</text>
+        <text
+           x="896"
+           y="2464"
+           fill="#bfc2c4"
+           font-size="23"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text101">Panel klienta</text>
+      </g>
+      <g
+         inkscape:label="employee"
+         id="g103">
+        <rect
+           x="1560"
+           y="2400"
+           width="700"
+           height="85"
+           fill="#171c1c"
+           stroke="#007d80"
+           stroke-width="2"
+           id="rect101" />
+        <path
+           d="M1575 2423 h20 l8 8 h28 v32 h-56 z"
+           fill="none"
+           stroke="#007d80"
+           stroke-width="3"
+           stroke-linejoin="round"
+           id="path101" />
+        <text
+           x="1646"
+           y="2435"
+           fill="#f5f5f3"
+           font-size="31"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="700"
+           text-anchor="start"
+           id="text102">employee/</text>
+        <text
+           x="1646"
+           y="2464"
+           fill="#bfc2c4"
+           font-size="23"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text103">Panel pracownika</text>
+      </g>
+      <g
+         inkscape:label="css"
+         id="g105">
+        <rect
+           x="2310"
+           y="2400"
+           width="1440"
+           height="85"
+           fill="#171c1c"
+           stroke="#007d80"
+           stroke-width="2"
+           id="rect103" />
+        <path
+           d="M2325 2423 h20 l8 8 h28 v32 h-56 z"
+           fill="none"
+           stroke="#007d80"
+           stroke-width="3"
+           stroke-linejoin="round"
+           id="path103" />
+        <text
+           x="2396"
+           y="2435"
+           fill="#f5f5f3"
+           font-size="31"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="700"
+           text-anchor="start"
+           id="text104">css/</text>
+        <text
+           x="2396"
+           y="2464"
+           fill="#bfc2c4"
+           font-size="23"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text105">Warstwa wizualna</text>
+      </g>
+      <g
+         inkscape:label="js"
+         id="g107">
+        <rect
+           x="810"
+           y="3010"
+           width="700"
+           height="85"
+           fill="#171c1c"
+           stroke="#007d80"
+           stroke-width="2"
+           id="rect105" />
+        <path
+           d="M825 3033 h20 l8 8 h28 v32 h-56 z"
+           fill="none"
+           stroke="#007d80"
+           stroke-width="3"
+           stroke-linejoin="round"
+           id="path105" />
+        <text
+           x="896"
+           y="3045"
+           fill="#f5f5f3"
+           font-size="31"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="700"
+           text-anchor="start"
+           id="text106">js/</text>
+        <text
+           x="896"
+           y="3074"
+           fill="#bfc2c4"
+           font-size="23"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text107">Interakcje w przeglądarce</text>
+      </g>
+      <g
+         inkscape:label="assets"
+         id="g109">
+        <rect
+           x="1560"
+           y="2830"
+           width="700"
+           height="85"
+           fill="#171c1c"
+           stroke="#007d80"
+           stroke-width="2"
+           id="rect107" />
+        <path
+           d="M1575 2853 h20 l8 8 h28 v32 h-56 z"
+           fill="none"
+           stroke="#007d80"
+           stroke-width="3"
+           stroke-linejoin="round"
+           id="path107" />
+        <text
+           x="1646"
+           y="2865"
+           fill="#f5f5f3"
+           font-size="31"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="700"
+           text-anchor="start"
+           id="text108">assets/</text>
+        <text
+           x="1646"
+           y="2894"
+           fill="#bfc2c4"
+           font-size="23"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text109">Zasoby graficzne</text>
+      </g>
+      <g
+         inkscape:label="icons"
+         id="g110">
+        <rect
+           x="1585"
+           y="2935"
+           width="675"
+           height="48"
+           fill="#171c1c"
+           stroke="#007d80"
+           stroke-width="2"
+           id="rect109" />
+        <text
+           x="1602"
+           y="2967"
+           fill="#f5f5f3"
+           font-size="25"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="700"
+           text-anchor="start"
+           id="text110">icons/</text>
+      </g>
+      <g
+         inkscape:label="images"
+         id="g111">
+        <rect
+           x="1585"
+           y="3160"
+           width="675"
+           height="48"
+           fill="#171c1c"
+           stroke="#007d80"
+           stroke-width="2"
+           id="rect110" />
+        <text
+           x="1602"
+           y="3192"
+           fill="#f5f5f3"
+           font-size="25"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="700"
+           text-anchor="start"
+           id="text111">images/</text>
+      </g>
+      <g
+         inkscape:label="textures"
+         id="g112">
+        <rect
+           x="1585"
+           y="3275"
+           width="675"
+           height="48"
+           fill="#171c1c"
+           stroke="#007d80"
+           stroke-width="2"
+           id="rect111" />
+        <text
+           x="1602"
+           y="3307"
+           fill="#f5f5f3"
+           font-size="25"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="700"
+           text-anchor="start"
+           id="text112">textures/</text>
+      </g>
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer4"
+     inkscape:label="04 Pliki">
+    <g
+       id="g26"
+       inkscape:label="root"
+       transform="translate(0.5291647)">
+      <g
+         id="g19"
+         inkscape:label="01 f readme"
+         transform="translate(1126.8604,-47.360419)">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#c99436;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           id="rect8"
+           width="89.958336"
+           height="15.875"
+           x="26.458334"
+           y="206.375" />
+        <g
+           id="g9"
+           style="fill:none;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path113" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path114" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text19"><tspan
+             sodipodi:role="line"
+             id="tspan19"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="215.98422">README.md</tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="225.24463"
+             id="tspan27" /></text>
+      </g>
+      <g
+         id="g25"
+         inkscape:label="02 f gitignore"
+         transform="translate(1126.8604,32.01458)">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           id="rect19"
+           width="89.958336"
+           height="15.875"
+           x="26.458334"
+           y="206.375" />
+        <g
+           id="g21"
+           style="fill:none;stroke:#bfc2c4;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path115" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#bfc2c4;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path116" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text25"><tspan
+             sodipodi:role="line"
+             id="tspan25"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="215.98422">.gitignore</tspan></text>
+      </g>
+    </g>
+    <g
+       id="g27"
+       inkscape:label="01 config">
+      <g
+         id="g12"
+         inkscape:label="01 f database">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#c99436;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           id="rect9"
+           width="89.958336"
+           height="15.875"
+           x="26.458334"
+           y="206.375" />
+        <g
+           id="g11"
+           style="fill:none;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path117" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path118" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text11"><tspan
+             sodipodi:role="line"
+             id="tspan11"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="215.98422">database.php</tspan></text>
+      </g>
+    </g>
+    <g
+       id="g40"
+       inkscape:label="02 database"
+       transform="translate(227.80625,159.01458)">
+      <g
+         id="g39"
+         inkscape:label="03 f erd-png">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#c99436;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           id="rect36"
+           width="89.958336"
+           height="15.875"
+           x="26.458334"
+           y="206.375" />
+        <g
+           id="g38"
+           style="fill:none;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path119" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path130" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text38"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="215.98422"
+             id="tspan48">erd.png</tspan></text>
+      </g>
+      <g
+         id="g42"
+         inkscape:label="02 f erd-dbml"
+         transform="translate(-9.4166677e-7,-79.375001)">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#c99436;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           id="rect40"
+           width="89.958336"
+           height="15.875"
+           x="26.458334"
+           y="206.375" />
+        <g
+           id="g41"
+           style="fill:none;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path131" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path132" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text41"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="215.98422"
+             id="tspan47">erd.dbml</tspan></text>
+      </g>
+      <g
+         id="g45"
+         inkscape:label="01 f database"
+         transform="translate(-9.4166677e-7,-159.01458)">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#c99436;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           id="rect43"
+           width="89.958336"
+           height="15.875"
+           x="26.458334"
+           y="206.375" />
+        <g
+           id="g44"
+           style="fill:none;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path133" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path134" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text44"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="215.98422"
+             id="tspan46">database.sql</tspan></text>
+      </g>
+    </g>
+    <g
+       id="g91"
+       inkscape:label="03 includes"
+       transform="translate(227.80625,159.01458)">
+      <g
+         id="g90"
+         inkscape:label="04 f admin-nav"
+         transform="translate(227.54166,79.374997)">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#c99436;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           id="rect88"
+           width="89.958336"
+           height="15.875"
+           x="26.458334"
+           y="206.375" />
+        <g
+           id="g89"
+           style="fill:none;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path135" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path136" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text89"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="215.98422"
+             id="tspan91">admin-nav.php</tspan></text>
+      </g>
+      <g
+         id="g84"
+         inkscape:label="03 f profile-functions"
+         transform="translate(227.54166)">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#c99436;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           id="rect81"
+           width="89.958336"
+           height="15.875"
+           x="26.458334"
+           y="206.375" />
+        <g
+           id="g83"
+           style="fill:none;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path137" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path138" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.7678px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text83"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;font-size:5.7678px"
+             x="41.939041"
+             y="215.98422"
+             id="tspan83">profile-functions.php</tspan></text>
+      </g>
+      <g
+         id="g86"
+         inkscape:label="02 f booking-rules"
+         transform="translate(227.54166,-79.375001)">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#c99436;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           id="rect84"
+           width="89.958336"
+           height="15.875"
+           x="26.458334"
+           y="206.375" />
+        <g
+           id="g85"
+           style="fill:none;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path139" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path140" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.1359px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text85"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.1359px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="215.98422"
+             id="tspan85">booking-rules.php</tspan></text>
+      </g>
+      <g
+         id="g88"
+         inkscape:label="01 f auth"
+         transform="translate(227.54166,-159.01458)">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#c99436;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           id="rect86"
+           width="89.958336"
+           height="15.875"
+           x="26.458334"
+           y="206.375" />
+        <g
+           id="g87"
+           style="fill:none;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path141" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path142" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text87"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="215.98422"
+             id="tspan87">auth.php</tspan></text>
+      </g>
+    </g>
+    <g
+       id="g202"
+       inkscape:label="04 public"
+       transform="translate(227.80625,159.01458)">
+      <g
+         id="g191"
+         inkscape:label="Plik — chgpasswd.php"
+         transform="translate(455.08332,158.75)">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#c99436;stroke-width:0.586448;stroke-dasharray:none;stroke-opacity:1"
+           id="rect189"
+           width="110.50675"
+           height="15.872274"
+           x="26.51877"
+           y="206.34909" />
+        <g
+           id="g190"
+           style="fill:none;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path189" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path190" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text190"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="215.98422"
+             id="tspan190">chgpasswd.php</tspan></text>
+      </g>
+      <g
+         id="g193"
+         inkscape:label="Plik — profile.php"
+         transform="translate(455.08332,95.249996)">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#c99436;stroke-width:0.586448;stroke-dasharray:none;stroke-opacity:1"
+           id="rect191"
+           width="110.50675"
+           height="15.872274"
+           x="26.51877"
+           y="206.35999" />
+        <g
+           id="g192"
+           style="fill:none;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path191" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path192" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text192"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="215.98422"
+             id="tspan192">profile.php</tspan></text>
+      </g>
+      <g
+         id="g195"
+         inkscape:label="Plik — logout.php"
+         transform="translate(455.08332,31.749997)">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#c99436;stroke-width:0.586448;stroke-dasharray:none;stroke-opacity:1"
+           id="rect193"
+           width="110.50675"
+           height="15.872274"
+           x="26.51877"
+           y="206.3709" />
+        <g
+           id="g194"
+           style="fill:none;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path193" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path194" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text194"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="215.98422"
+             id="tspan203">logout.php</tspan></text>
+      </g>
+      <g
+         id="g197"
+         inkscape:label="Plik — register.php"
+         transform="translate(455.08332,-31.750002)">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#c99436;stroke-width:0.586448;stroke-dasharray:none;stroke-opacity:1"
+           id="rect195"
+           width="110.50675"
+           height="15.872274"
+           x="26.51877"
+           y="206.38179" />
+        <g
+           id="g196"
+           style="fill:none;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path195" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path196" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text196"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="215.98422"
+             id="tspan196">register.php</tspan></text>
+      </g>
+      <g
+         id="g199"
+         inkscape:label="Plik — login.php"
+         transform="translate(455.08332,-95.250001)">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#c99436;stroke-width:0.586448;stroke-dasharray:none;stroke-opacity:1"
+           id="rect197"
+           width="110.50675"
+           height="15.872274"
+           x="26.51877"
+           y="206.3927" />
+        <g
+           id="g198"
+           style="fill:none;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path197" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path198" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text198"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="215.98422"
+             id="tspan198">login.php</tspan></text>
+      </g>
+      <g
+         id="g201"
+         inkscape:label="Plik — index.php"
+         transform="translate(455.08332,-159.01458)">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#c99436;stroke-width:0.586448;stroke-dasharray:none;stroke-opacity:1"
+           id="rect199"
+           width="110.50675"
+           height="15.872274"
+           x="26.51877"
+           y="206.40364" />
+        <g
+           id="g200"
+           style="fill:none;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path199" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path200" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text200"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="215.98422"
+             id="tspan202">index.php</tspan></text>
+      </g>
+    </g>
+    <g
+       id="g157"
+       inkscape:label="05 diagrams"
+       transform="translate(227.80625,159.01458)">
+      <g
+         id="g134"
+         inkscape:label="03 f booking-flow"
+         transform="translate(693.20832)">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#c99436;stroke-width:0.585542;stroke-dasharray:none;stroke-opacity:1"
+           id="rect132"
+           width="110.53946"
+           height="15.818624"
+           x="26.486521"
+           y="206.40318" />
+        <g
+           id="g133"
+           style="fill:none;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path143" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path144" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text133"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="215.98422"
+             id="tspan133">booking-flow.svg</tspan></text>
+      </g>
+      <g
+         id="g136"
+         inkscape:label="02 f system-architecture"
+         transform="translate(693.20832,-55.562501)">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#c99436;stroke-width:0.585542;stroke-dasharray:none;stroke-opacity:1"
+           id="rect134"
+           width="110.53946"
+           height="15.818624"
+           x="26.486521"
+           y="206.40318" />
+        <g
+           id="g135"
+           style="fill:none;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path145" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path146" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.7761px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text135"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.7761px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="215.98422"
+             id="tspan148">system-architecture.svg</tspan></text>
+      </g>
+      <g
+         id="g138"
+         inkscape:label="01 f project-structure"
+         transform="translate(693.20832,-111.125)">
+        <rect
+           style="fill:#1c1c1c;fill-opacity:1;stroke:#c99436;stroke-width:0.585542;stroke-dasharray:none;stroke-opacity:1"
+           id="rect136"
+           width="110.53946"
+           height="15.818624"
+           x="26.486521"
+           y="206.40318" />
+        <g
+           id="g137"
+           style="fill:none;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+           inkscape:label="file"
+           transform="matrix(0.9187182,0,0,0.81514249,4.99574,37.893242)">
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 27.918727,221.97601 v -11.09616 h 5.105554 l 2.483426,2.48343 v 8.60612 z"
+             id="path147" />
+          <path
+             style="fill:none;fill-opacity:1;stroke:#c99436;stroke-width:0.611483;stroke-dasharray:none;stroke-opacity:1"
+             d="m 32.971443,210.9525 v 2.40417 h 2.457006"
+             id="path148" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="41.939041"
+           y="215.98422"
+           id="text137"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none"
+             x="41.939041"
+             y="215.98422"
+             id="tspan137">project-structure.svg</tspan></text>
+      </g>
+    </g>
+    <g
+       inkscape:label="04 public"
+       transform="scale(0.26458333333333334)"
+       id="g228">
+      <g
+         inkscape:label="index.php"
+         id="g150">
+        <rect
+           x="85"
+           y="2505"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect149" />
+        <path
+           d="M97 2518 h15 l9 9 v24 h-24 z M112 2518 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path150" />
+        <text
+           x="134"
+           y="2541.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text150">index.php</text>
+      </g>
+      <g
+         inkscape:label="users.php"
+         id="g151">
+        <rect
+           x="85"
+           y="2617"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect150" />
+        <path
+           d="M97 2630 h15 l9 9 v24 h-24 z M112 2630 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path151" />
+        <text
+           x="134"
+           y="2653.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text151">users.php</text>
+      </g>
+      <g
+         inkscape:label="categories.php"
+         id="g152">
+        <rect
+           x="85"
+           y="2729"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect151" />
+        <path
+           d="M97 2742 h15 l9 9 v24 h-24 z M112 2742 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path152" />
+        <text
+           x="134"
+           y="2765.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text152">categories.php</text>
+      </g>
+      <g
+         inkscape:label="services.php"
+         id="g153">
+        <rect
+           x="85"
+           y="2841"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect152" />
+        <path
+           d="M97 2854 h15 l9 9 v24 h-24 z M112 2854 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path153" />
+        <text
+           x="134"
+           y="2877.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text153">services.php</text>
+      </g>
+      <g
+         inkscape:label="employees.php"
+         id="g154">
+        <rect
+           x="85"
+           y="2953"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect153" />
+        <path
+           d="M97 2966 h15 l9 9 v24 h-24 z M112 2966 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path154" />
+        <text
+           x="134"
+           y="2989.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text154">employees.php</text>
+      </g>
+      <g
+         inkscape:label="employee-services.php"
+         id="g155">
+        <rect
+           x="85"
+           y="3065"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect154" />
+        <path
+           d="M97 3078 h15 l9 9 v24 h-24 z M112 3078 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path155" />
+        <text
+           x="134"
+           y="3101.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text155">employee-services.php</text>
+      </g>
+      <g
+         inkscape:label="availability.php"
+         id="g156">
+        <rect
+           x="85"
+           y="3177"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect155" />
+        <path
+           d="M97 3190 h15 l9 9 v24 h-24 z M112 3190 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path156" />
+        <text
+           x="134"
+           y="3213.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text156">availability.php</text>
+      </g>
+      <g
+         inkscape:label="reservations.php"
+         id="g158">
+        <rect
+           x="85"
+           y="3289"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect156" />
+        <path
+           d="M97 3302 h15 l9 9 v24 h-24 z M112 3302 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path157" />
+        <text
+           x="134"
+           y="3325.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text157">reservations.php</text>
+      </g>
+      <g
+         inkscape:label="index.php"
+         id="g161">
+        <rect
+           x="835"
+           y="2505"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect158" />
+        <path
+           d="M847 2518 h15 l9 9 v24 h-24 z M862 2518 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path161" />
+        <text
+           x="884"
+           y="2541.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text161">index.php</text>
+      </g>
+      <g
+         inkscape:label="services.php"
+         id="g166">
+        <rect
+           x="835"
+           y="2617"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect161" />
+        <path
+           d="M847 2630 h15 l9 9 v24 h-24 z M862 2630 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path166" />
+        <text
+           x="884"
+           y="2653.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text166">services.php</text>
+      </g>
+      <g
+         inkscape:label="reservations.php"
+         id="g167">
+        <rect
+           x="835"
+           y="2729"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect166" />
+        <path
+           d="M847 2742 h15 l9 9 v24 h-24 z M862 2742 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path167" />
+        <text
+           x="884"
+           y="2765.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text167">reservations.php</text>
+      </g>
+      <g
+         inkscape:label="cancel-reservation.php"
+         id="g170">
+        <rect
+           x="835"
+           y="2841"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect167" />
+        <path
+           d="M847 2854 h15 l9 9 v24 h-24 z M862 2854 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path169" />
+        <text
+           x="884"
+           y="2877.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text169">cancel-reservation.php</text>
+      </g>
+      <g
+         inkscape:label="index.php"
+         id="g171">
+        <rect
+           x="1585"
+           y="2505"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect170" />
+        <path
+           d="M1597 2518 h15 l9 9 v24 h-24 z M1612 2518 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path170" />
+        <text
+           x="1634"
+           y="2541.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text170">index.php</text>
+      </g>
+      <g
+         inkscape:label="reservations.php"
+         id="g172">
+        <rect
+           x="1585"
+           y="2617"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect171" />
+        <path
+           d="M1597 2630 h15 l9 9 v24 h-24 z M1612 2630 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path171" />
+        <text
+           x="1634"
+           y="2653.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text171">reservations.php</text>
+      </g>
+      <g
+         inkscape:label="style-admin-availability.css"
+         id="g173">
+        <rect
+           x="2335"
+           y="2510"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect172" />
+        <path
+           d="M2347 2523 h15 l9 9 v24 h-24 z M2362 2523 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path172" />
+        <text
+           x="2384"
+           y="2546.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text172">style-admin-availability.css</text>
+      </g>
+      <g
+         inkscape:label="style-admin-categories.css"
+         id="g174">
+        <rect
+           x="2335"
+           y="2593"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect173" />
+        <path
+           d="M2347 2606 h15 l9 9 v24 h-24 z M2362 2606 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path173" />
+        <text
+           x="2384"
+           y="2629.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text173">style-admin-categories.css</text>
+      </g>
+      <g
+         inkscape:label="style-admin-common.css"
+         id="g175">
+        <rect
+           x="2335"
+           y="2676"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect174" />
+        <path
+           d="M2347 2689 h15 l9 9 v24 h-24 z M2362 2689 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path174" />
+        <text
+           x="2384"
+           y="2712.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text174">style-admin-common.css</text>
+      </g>
+      <g
+         inkscape:label="style-admin-employee-services.css"
+         id="g176">
+        <rect
+           x="2335"
+           y="2759"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect175" />
+        <path
+           d="M2347 2772 h15 l9 9 v24 h-24 z M2362 2772 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path175" />
+        <text
+           x="2384"
+           y="2795.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text175">style-admin-employee-services.css</text>
+      </g>
+      <g
+         inkscape:label="style-admin-index.css"
+         id="g177">
+        <rect
+           x="2335"
+           y="2842"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect176" />
+        <path
+           d="M2347 2855 h15 l9 9 v24 h-24 z M2362 2855 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path176" />
+        <text
+           x="2384"
+           y="2878.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text176">style-admin-index.css</text>
+      </g>
+      <g
+         inkscape:label="style-admin-nav.css"
+         id="g178">
+        <rect
+           x="2335"
+           y="2925"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect177" />
+        <path
+           d="M2347 2938 h15 l9 9 v24 h-24 z M2362 2938 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path177" />
+        <text
+           x="2384"
+           y="2961.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text177">style-admin-nav.css</text>
+      </g>
+      <g
+         inkscape:label="style-admin-reservations.css"
+         id="g179">
+        <rect
+           x="2335"
+           y="3008"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect178" />
+        <path
+           d="M2347 3021 h15 l9 9 v24 h-24 z M2362 3021 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path178" />
+        <text
+           x="2384"
+           y="3044.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text178">style-admin-reservations.css</text>
+      </g>
+      <g
+         inkscape:label="style-admin-services.css"
+         id="g180">
+        <rect
+           x="2335"
+           y="3091"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect179" />
+        <path
+           d="M2347 3104 h15 l9 9 v24 h-24 z M2362 3104 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path179" />
+        <text
+           x="2384"
+           y="3127.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text179">style-admin-services.css</text>
+      </g>
+      <g
+         inkscape:label="style-admin-users.css"
+         id="g181">
+        <rect
+           x="2335"
+           y="3174"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect180" />
+        <path
+           d="M2347 3187 h15 l9 9 v24 h-24 z M2362 3187 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path180" />
+        <text
+           x="2384"
+           y="3210.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text180">style-admin-users.css</text>
+      </g>
+      <g
+         inkscape:label="style-base.css"
+         id="g182">
+        <rect
+           x="2335"
+           y="3257"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect181" />
+        <path
+           d="M2347 3270 h15 l9 9 v24 h-24 z M2362 3270 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path181" />
+        <text
+           x="2384"
+           y="3293.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text181">style-base.css</text>
+      </g>
+      <g
+         inkscape:label="style-client-common.css"
+         id="g183">
+        <rect
+           x="2335"
+           y="3340"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect182" />
+        <path
+           d="M2347 3353 h15 l9 9 v24 h-24 z M2362 3353 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path182" />
+        <text
+           x="2384"
+           y="3376.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text182">style-client-common.css</text>
+      </g>
+      <g
+         inkscape:label="style-client-index.css"
+         id="g184">
+        <rect
+           x="2335"
+           y="3423"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect183" />
+        <path
+           d="M2347 3436 h15 l9 9 v24 h-24 z M2362 3436 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path183" />
+        <text
+           x="2384"
+           y="3459.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text183">style-client-index.css</text>
+      </g>
+      <g
+         inkscape:label="style-client-reservations.css"
+         id="g203">
+        <rect
+           x="2335"
+           y="3506"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect184" />
+        <path
+           d="M2347 3519 h15 l9 9 v24 h-24 z M2362 3519 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path201" />
+        <text
+           x="2384"
+           y="3542.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text201">style-client-reservations.css</text>
+      </g>
+      <g
+         inkscape:label="style-client-services.css"
+         id="g204">
+        <rect
+           x="3045"
+           y="2510"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect203" />
+        <path
+           d="M3057 2523 h15 l9 9 v24 h-24 z M3072 2523 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path203" />
+        <text
+           x="3094"
+           y="2546.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text203">style-client-services.css</text>
+      </g>
+      <g
+         inkscape:label="style-components.css"
+         id="g205">
+        <rect
+           x="3045"
+           y="2593"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect204" />
+        <path
+           d="M3057 2606 h15 l9 9 v24 h-24 z M3072 2606 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path204" />
+        <text
+           x="3094"
+           y="2629.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text204">style-components.css</text>
+      </g>
+      <g
+         inkscape:label="style-employee-common.css"
+         id="g206">
+        <rect
+           x="3045"
+           y="2676"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect205" />
+        <path
+           d="M3057 2689 h15 l9 9 v24 h-24 z M3072 2689 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path205" />
+        <text
+           x="3094"
+           y="2712.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text205">style-employee-common.css</text>
+      </g>
+      <g
+         inkscape:label="style-employee-reservations.css"
+         id="g207">
+        <rect
+           x="3045"
+           y="2759"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect206" />
+        <path
+           d="M3057 2772 h15 l9 9 v24 h-24 z M3072 2772 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path206" />
+        <text
+           x="3094"
+           y="2795.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text206">style-employee-reservations.css</text>
+      </g>
+      <g
+         inkscape:label="style-layout.css"
+         id="g208">
+        <rect
+           x="3045"
+           y="2842"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect207" />
+        <path
+           d="M3057 2855 h15 l9 9 v24 h-24 z M3072 2855 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path207" />
+        <text
+           x="3094"
+           y="2878.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text207">style-layout.css</text>
+      </g>
+      <g
+         inkscape:label="style-public-auth.css"
+         id="g209">
+        <rect
+           x="3045"
+           y="2925"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect208" />
+        <path
+           d="M3057 2938 h15 l9 9 v24 h-24 z M3072 2938 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path208" />
+        <text
+           x="3094"
+           y="2961.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text208">style-public-auth.css</text>
+      </g>
+      <g
+         inkscape:label="style-public-chgpasswd.css"
+         id="g210">
+        <rect
+           x="3045"
+           y="3008"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect209" />
+        <path
+           d="M3057 3021 h15 l9 9 v24 h-24 z M3072 3021 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path209" />
+        <text
+           x="3094"
+           y="3044.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text209">style-public-chgpasswd.css</text>
+      </g>
+      <g
+         inkscape:label="style-public-index.css"
+         id="g211">
+        <rect
+           x="3045"
+           y="3091"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect210" />
+        <path
+           d="M3057 3104 h15 l9 9 v24 h-24 z M3072 3104 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path210" />
+        <text
+           x="3094"
+           y="3127.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text210">style-public-index.css</text>
+      </g>
+      <g
+         inkscape:label="style-public-login.css"
+         id="g212">
+        <rect
+           x="3045"
+           y="3174"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect211" />
+        <path
+           d="M3057 3187 h15 l9 9 v24 h-24 z M3072 3187 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path211" />
+        <text
+           x="3094"
+           y="3210.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text211">style-public-login.css</text>
+      </g>
+      <g
+         inkscape:label="style-public-profile.css"
+         id="g213">
+        <rect
+           x="3045"
+           y="3257"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect212" />
+        <path
+           d="M3057 3270 h15 l9 9 v24 h-24 z M3072 3270 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path212" />
+        <text
+           x="3094"
+           y="3293.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text212">style-public-profile.css</text>
+      </g>
+      <g
+         inkscape:label="style-public-register.css"
+         id="g214">
+        <rect
+           x="3045"
+           y="3340"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect213" />
+        <path
+           d="M3057 3353 h15 l9 9 v24 h-24 z M3072 3353 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path213" />
+        <text
+           x="3094"
+           y="3376.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text213">style-public-register.css</text>
+      </g>
+      <g
+         inkscape:label="style-variables.css"
+         id="g215">
+        <rect
+           x="3045"
+           y="3423"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect214" />
+        <path
+           d="M3057 3436 h15 l9 9 v24 h-24 z M3072 3436 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path214" />
+        <text
+           x="3094"
+           y="3459.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text214">style-variables.css</text>
+      </g>
+      <g
+         inkscape:label="style-workspace.css"
+         id="g216">
+        <rect
+           x="3045"
+           y="3506"
+           width="680"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect215" />
+        <path
+           d="M3057 3519 h15 l9 9 v24 h-24 z M3072 3519 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path215" />
+        <text
+           x="3094"
+           y="3542.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text215">style-workspace.css</text>
+      </g>
+      <g
+         inkscape:label="script-admin-services.js"
+         id="g217">
+        <rect
+           x="835"
+           y="3115"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect216" />
+        <path
+           d="M847 3128 h15 l9 9 v24 h-24 z M862 3128 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path216" />
+        <text
+           x="884"
+           y="3151.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text216">script-admin-services.js</text>
+      </g>
+      <g
+         inkscape:label="script-admin-users.js"
+         id="g218">
+        <rect
+           x="835"
+           y="3182"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect217" />
+        <path
+           d="M847 3195 h15 l9 9 v24 h-24 z M862 3195 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path217" />
+        <text
+           x="884"
+           y="3218.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text217">script-admin-users.js</text>
+      </g>
+      <g
+         inkscape:label="script-client-services.js"
+         id="g219">
+        <rect
+           x="835"
+           y="3249"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect218" />
+        <path
+           d="M847 3262 h15 l9 9 v24 h-24 z M862 3262 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path218" />
+        <text
+           x="884"
+           y="3285.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text218">script-client-services.js</text>
+      </g>
+      <g
+         inkscape:label="script-public-chgpasswd.js"
+         id="g220">
+        <rect
+           x="835"
+           y="3316"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect219" />
+        <path
+           d="M847 3329 h15 l9 9 v24 h-24 z M862 3329 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path219" />
+        <text
+           x="884"
+           y="3352.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text219">script-public-chgpasswd.js</text>
+      </g>
+      <g
+         inkscape:label="script-public-profile.js"
+         id="g221">
+        <rect
+           x="835"
+           y="3383"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect220" />
+        <path
+           d="M847 3396 h15 l9 9 v24 h-24 z M862 3396 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path220" />
+        <text
+           x="884"
+           y="3419.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text220">script-public-profile.js</text>
+      </g>
+      <g
+         inkscape:label="script-public-register.js"
+         id="g222">
+        <rect
+           x="835"
+           y="3450"
+           width="675"
+           height="55"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect221" />
+        <path
+           d="M847 3463 h15 l9 9 v24 h-24 z M862 3463 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path221" />
+        <text
+           x="884"
+           y="3486.3"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text221">script-public-register.js</text>
+      </g>
+      <g
+         inkscape:label="clipper.svg"
+         id="g223">
+        <rect
+           x="1610"
+           y="2995"
+           width="650"
+           height="48"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect222" />
+        <path
+           d="M1622 3008 h15 l9 9 v24 h-24 z M1637 3008 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path222" />
+        <text
+           x="1659"
+           y="3026.68"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text222">clipper.svg</text>
+      </g>
+      <g
+         inkscape:label="razor.svg"
+         id="g224">
+        <rect
+           x="1610"
+           y="3050"
+           width="650"
+           height="48"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect223" />
+        <path
+           d="M1622 3063 h15 l9 9 v24 h-24 z M1637 3063 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path223" />
+        <text
+           x="1659"
+           y="3081.68"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text223">razor.svg</text>
+      </g>
+      <g
+         inkscape:label="scissors.svg"
+         id="g225">
+        <rect
+           x="1610"
+           y="3105"
+           width="650"
+           height="48"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect224" />
+        <path
+           d="M1622 3118 h15 l9 9 v24 h-24 z M1637 3118 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path224" />
+        <text
+           x="1659"
+           y="3136.68"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text224">scissors.svg</text>
+      </g>
+      <g
+         inkscape:label="guitar-mural.webp"
+         id="g226">
+        <rect
+           x="1610"
+           y="3220"
+           width="650"
+           height="48"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect225" />
+        <path
+           d="M1622 3233 h15 l9 9 v24 h-24 z M1637 3233 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path225" />
+        <text
+           x="1659"
+           y="3251.68"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text225">guitar-mural.webp</text>
+      </g>
+      <g
+         inkscape:label="grain.webp"
+         id="g227">
+        <rect
+           x="1610"
+           y="3335"
+           width="650"
+           height="48"
+           fill="#1c1c1c"
+           stroke="#c99436"
+           stroke-width="2"
+           id="rect226" />
+        <path
+           d="M1622 3348 h15 l9 9 v24 h-24 z M1637 3348 v9 h9"
+           fill="none"
+           stroke="#c99436"
+           stroke-width="2"
+           stroke-linejoin="round"
+           id="path226" />
+        <text
+           x="1659"
+           y="3366.68"
+           fill="#f5f5f3"
+           font-size="24"
+           font-family="DejaVu Sans Mono, monospace"
+           font-weight="400"
+           text-anchor="start"
+           id="text226">grain.webp</text>
+      </g>
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer5"
+     inkscape:label="05 Etykiety">
+    <g
+       id="g188"
+       inkscape:label="root">
+      <g
+         id="g229"
+         inkscape:label="01 e readme"
+         transform="translate(1127.125,-47.624998)">
+        <rect
+           style="fill:#fff5ee;fill-opacity:1;stroke:none;stroke-width:0.761302;stroke-dasharray:none;stroke-opacity:1"
+           id="rect169"
+           width="89.958336"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <rect
+           style="fill:#c99436;fill-opacity:1;stroke:none;stroke-width:0.163499;stroke-dasharray:none;stroke-opacity:1"
+           id="rect228"
+           width="1.5875"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.35px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.476954"
+           y="241.29788"
+           id="text228"><tspan
+             sodipodi:role="line"
+             id="tspan170"
+             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.35px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';fill:#101010;fill-opacity:1;stroke-width:0.529167"
+             x="31.476954"
+             y="241.29788">DOKUMENTACJA GŁÓWNA</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.534098"
+           y="250.571"
+           id="text229"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="250.571"
+             id="tspan179">Opis projektu, instrukcja  </tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="257.84705"
+             id="tspan180">instalacji, obsługi i wdrożenia</tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="265.12308"
+             id="tspan181">aplikacji oraz dokumentacja tech.</tspan></text>
+      </g>
+      <g
+         id="g231"
+         inkscape:label="02 e gitignore"
+         transform="translate(1127.125,31.750001)">
+        <rect
+           style="fill:#fff5ee;fill-opacity:1;stroke:none;stroke-width:0.761302;stroke-dasharray:none;stroke-opacity:1"
+           id="rect229"
+           width="89.958336"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <rect
+           style="fill:#bfc2c4;fill-opacity:1;stroke:none;stroke-width:0.163499;stroke-dasharray:none;stroke-opacity:1"
+           id="rect230"
+           width="1.5875"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.35px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.476954"
+           y="241.29788"
+           id="text230"><tspan
+             sodipodi:role="line"
+             id="tspan174"
+             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.35px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';fill:#101010;fill-opacity:1;stroke-width:0.529167"
+             x="31.476954"
+             y="241.29788">KONFIGURACJA GIT</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.534098"
+           y="250.571"
+           id="text231"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="250.571"
+             id="tspan177">Określa pliki i katalogi pomijane</tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="257.84705"
+             id="tspan183">podczas śledzenia zmian w</tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="265.12308"
+             id="tspan184">repozytorium.</tspan></text>
+      </g>
+    </g>
+    <g
+       id="g72"
+       inkscape:label="01 config">
+      <g
+         id="g61"
+         inkscape:label="01 e database">
+        <rect
+           style="fill:#fff5ee;fill-opacity:1;stroke:none;stroke-width:0.761302;stroke-dasharray:none;stroke-opacity:1"
+           id="rect57"
+           width="89.958336"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <rect
+           style="fill:#c99436;fill-opacity:1;stroke:none;stroke-width:0.163499;stroke-dasharray:none;stroke-opacity:1"
+           id="rect58"
+           width="1.5875"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:5.7777px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.476954"
+           y="241.29788"
+           id="text58"><tspan
+             sodipodi:role="line"
+             id="tspan58"
+             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:5.7777px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';fill:#101010;fill-opacity:1;stroke-width:0.529167"
+             x="31.476954"
+             y="241.29788">POŁĄCZENIE Z BAZĄ DANYCH</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.5544px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.534098"
+           y="250.571"
+           id="text61"><tspan
+             sodipodi:role="line"
+             id="tspan59"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.5544px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="250.571">Konfiguracja połączenia PDO</tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.5544px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="257.84705"
+             id="tspan60">z serwerem MySQL.</tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.5544px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="265.12308"
+             id="tspan61">Udostępnia połączenie aplikacji.</tspan></text>
+      </g>
+    </g>
+    <g
+       id="g73"
+       inkscape:label="02 database">
+      <g
+         id="g16"
+         inkscape:label="01 e erd-png"
+         transform="translate(227.54166,158.75)">
+        <rect
+           style="fill:#fff5ee;fill-opacity:1;stroke:none;stroke-width:0.761302;stroke-dasharray:none;stroke-opacity:1"
+           id="rect12"
+           width="89.958336"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <rect
+           style="fill:#c99436;fill-opacity:1;stroke:none;stroke-width:0.163499;stroke-dasharray:none;stroke-opacity:1"
+           id="rect13"
+           width="1.5875"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.35px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.476954"
+           y="241.29788"
+           id="text13"><tspan
+             sodipodi:role="line"
+             id="tspan13"
+             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.35px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';fill:#101010;fill-opacity:1;stroke-width:0.529167"
+             x="31.476954"
+             y="241.29788">DIAGRAM ERD</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.534098"
+           y="250.571"
+           id="text14"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="250.571"
+             id="tspan69">Graficzne odwzorowanie </tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="257.84705"
+             id="tspan70">struktury oraz relacji bazy </tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="265.12308"
+             id="tspan72">danych.</tspan></text>
+      </g>
+      <g
+         id="g53"
+         inkscape:label="01 e erd-dbml"
+         transform="translate(227.54166,79.375)">
+        <rect
+           style="fill:#fff5ee;fill-opacity:1;stroke:none;stroke-width:0.761302;stroke-dasharray:none;stroke-opacity:1"
+           id="rect49"
+           width="89.958336"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <rect
+           style="fill:#c99436;fill-opacity:1;stroke:none;stroke-width:0.163499;stroke-dasharray:none;stroke-opacity:1"
+           id="rect50"
+           width="1.5875"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.35px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.476954"
+           y="241.29788"
+           id="text50"><tspan
+             sodipodi:role="line"
+             id="tspan50"
+             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.35px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';fill:#101010;fill-opacity:1;stroke-width:0.529167"
+             x="31.476954"
+             y="241.29788">MODEL LOGICZNY BAZY</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.8020px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.534098"
+           y="250.571"
+           id="text53"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.8020px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="250.571"
+             id="tspan53">Tekstowa definicja struktury i </tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.8020px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="257.84705"
+             id="tspan66">relacji bazy danych w formacie</tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.8020px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="265.12308"
+             id="tspan67">DBML.</tspan></text>
+      </g>
+      <g
+         id="g57"
+         inkscape:label="01 e database"
+         transform="translate(227.54166)">
+        <rect
+           style="fill:#fff5ee;fill-opacity:1;stroke:none;stroke-width:0.761302;stroke-dasharray:none;stroke-opacity:1"
+           id="rect53"
+           width="89.958336"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <rect
+           style="fill:#c99436;fill-opacity:1;stroke:none;stroke-width:0.163499;stroke-dasharray:none;stroke-opacity:1"
+           id="rect54"
+           width="1.5875"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.35px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.476954"
+           y="241.29788"
+           id="text54"><tspan
+             sodipodi:role="line"
+             id="tspan54"
+             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.35px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';fill:#101010;fill-opacity:1;stroke-width:0.529167"
+             x="31.476954"
+             y="241.29788">SCHEMAT BAZY DANYCH</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.1384px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.534098"
+           y="250.571"
+           id="text57"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.1384px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="250.571"
+             id="tspan57">Tworzenie tabel, relacji i indeksów.</tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.1384px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="257.84705"
+             id="tspan63">Wprowadzenie danych </tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.1384px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="265.12308"
+             id="tspan64">demonstracyjnych.</tspan></text>
+      </g>
+    </g>
+    <g
+       id="g236"
+       inkscape:label="03 includes">
+      <g
+         id="g96"
+         inkscape:label="04 e admin-nav"
+         transform="translate(455.08333,238.125)">
+        <rect
+           style="fill:#fff5ee;fill-opacity:1;stroke:none;stroke-width:0.761302;stroke-dasharray:none;stroke-opacity:1"
+           id="rect92"
+           width="89.958336"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <rect
+           style="fill:#c99436;fill-opacity:1;stroke:none;stroke-width:0.163499;stroke-dasharray:none;stroke-opacity:1"
+           id="rect93"
+           width="1.5875"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:5.4399px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.476954"
+           y="241.29788"
+           id="text93"><tspan
+             sodipodi:role="line"
+             id="tspan93"
+             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:5.4399px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';fill:#101010;fill-opacity:1;stroke-width:0.529167"
+             x="31.476954"
+             y="241.29788">NAWIGACJA ADMINISTRATORA</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.5567px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.534098"
+           y="250.571"
+           id="text96"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.5567px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="250.571"
+             id="tspan96">Wspólne menu panelu admin.</tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.5567px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="257.84705"
+             id="tspan119">Oznaczanie aktywnej podstrony</tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.5567px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="265.12308"
+             id="tspan120">oraz bezpieczne wylogowanie.</tspan></text>
+      </g>
+      <g
+         id="g100"
+         inkscape:label="03 e profile-functions"
+         transform="translate(455.08333,158.75)">
+        <rect
+           style="fill:#fff5ee;fill-opacity:1;stroke:none;stroke-width:0.761302;stroke-dasharray:none;stroke-opacity:1"
+           id="rect96"
+           width="89.958336"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <rect
+           style="fill:#c99436;fill-opacity:1;stroke:none;stroke-width:0.163499;stroke-dasharray:none;stroke-opacity:1"
+           id="rect231"
+           width="1.5875"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.35px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.476954"
+           y="241.29788"
+           id="text97"><tspan
+             sodipodi:role="line"
+             id="tspan97"
+             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.35px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';fill:#101010;fill-opacity:1;stroke-width:0.529167"
+             x="31.476954"
+             y="241.29788">OBSŁUGA PROFILU</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.534098"
+           y="250.571"
+           id="text232"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="250.571"
+             id="tspan100">Odczyt, walidacja i aktualizacja</tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="257.84705"
+             id="tspan116">danych profilu użytkownika.</tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="265.12308"
+             id="tspan117">Kontrola unikalności numeru tel.</tspan></text>
+      </g>
+      <g
+         id="g104"
+         inkscape:label="02 e booking-rules"
+         transform="translate(455.08333,79.375)">
+        <rect
+           style="fill:#fff5ee;fill-opacity:1;stroke:none;stroke-width:0.761302;stroke-dasharray:none;stroke-opacity:1"
+           id="rect100"
+           width="89.958336"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <rect
+           style="fill:#c99436;fill-opacity:1;stroke:none;stroke-width:0.163499;stroke-dasharray:none;stroke-opacity:1"
+           id="rect232"
+           width="1.5875"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.35px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.476954"
+           y="241.29788"
+           id="text233"><tspan
+             sodipodi:role="line"
+             id="tspan101"
+             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.35px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';fill:#101010;fill-opacity:1;stroke-width:0.529167"
+             x="31.476954"
+             y="241.29788">REGUŁY REZERWACJI</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.534098"
+           y="250.571"
+           id="text234"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="250.571"
+             id="tspan104">Walidacja terminó i godzin.</tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="257.84705"
+             id="tspan113">Wykrywanie kolizji rezerwacji oraz</tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="265.12308"
+             id="tspan114">kontrola limitu aktywnych wizyt.</tspan></text>
+      </g>
+      <g
+         id="g108"
+         inkscape:label="01 e auth"
+         transform="translate(455.08333)">
+        <rect
+           style="fill:#fff5ee;fill-opacity:1;stroke:none;stroke-width:0.761302;stroke-dasharray:none;stroke-opacity:1"
+           id="rect104"
+           width="89.958336"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <rect
+           style="fill:#c99436;fill-opacity:1;stroke:none;stroke-width:0.163499;stroke-dasharray:none;stroke-opacity:1"
+           id="rect234"
+           width="1.5875"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.35px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.476954"
+           y="241.29788"
+           id="text235"><tspan
+             sodipodi:role="line"
+             id="tspan105"
+             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.35px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';fill:#101010;fill-opacity:1;stroke-width:0.529167"
+             x="31.476954"
+             y="241.29788">KONTROLA DOSTĘPU</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-dasharray:none;stroke-opacity:1"
+           x="31.534098"
+           y="250.571"
+           id="text236"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="250.571"
+             id="tspan108">Obsługa sesji i stanu zalogowania.</tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="257.84705"
+             id="tspan110">Weryfikacja ról, uprawnień oraz</tspan><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.529167"
+             x="31.534098"
+             y="265.12308"
+             id="tspan111">aktywności konta użytkownika.</tspan></text>
+      </g>
+    </g>
+    <g
+       id="g237"
+       inkscape:label="05 diagrams">
+      <g
+         id="g142"
+         inkscape:label="01 e project-structure"
+         transform="matrix(1,0,0,0.41333333,920.74998,184.22055)">
+        <rect
+           style="fill:#fff5ee;fill-opacity:1;stroke:none;stroke-width:0.84614;stroke-dasharray:none;stroke-opacity:1"
+           id="rect138"
+           width="111.125"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <rect
+           style="fill:#c99436;fill-opacity:1;stroke:none;stroke-width:0.163499;stroke-dasharray:none;stroke-opacity:1"
+           id="rect139"
+           width="1.5875"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.05388px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.823081;stroke-dasharray:none;stroke-opacity:1"
+           x="49.049011"
+           y="165.84018"
+           id="text142"
+           transform="scale(0.64291006,1.5554275)"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.05388px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.823081"
+             x="49.049011"
+             y="165.84018"
+             id="tspan142">Struktura katalogów i plików.</tspan></text>
+      </g>
+      <g
+         id="g145"
+         inkscape:label="01 e system-architecture"
+         transform="matrix(1,0,0,0.41333333,920.74998,239.78305)">
+        <rect
+           style="fill:#fff5ee;fill-opacity:1;stroke:none;stroke-width:0.84614;stroke-dasharray:none;stroke-opacity:1"
+           id="rect144"
+           width="111.125"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <rect
+           style="fill:#c99436;fill-opacity:1;stroke:none;stroke-width:0.163499;stroke-dasharray:none;stroke-opacity:1"
+           id="rect145"
+           width="1.5875"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.05388px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.823081;stroke-dasharray:none;stroke-opacity:1"
+           x="49.049011"
+           y="165.84018"
+           id="text145"
+           transform="scale(0.64291006,1.5554275)"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.05388px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.823081"
+             x="49.049011"
+             y="165.84018"
+             id="tspan145">Architektura i zależności systemu.</tspan></text>
+      </g>
+      <g
+         id="g147"
+         inkscape:label="03 e booking-flow"
+         transform="matrix(1,0,0,0.41333333,920.74998,295.34555)">
+        <rect
+           style="fill:#fff5ee;fill-opacity:1;stroke:none;stroke-width:0.84614;stroke-dasharray:none;stroke-opacity:1"
+           id="rect146"
+           width="111.125"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <rect
+           style="fill:#c99436;fill-opacity:1;stroke:none;stroke-width:0.163499;stroke-dasharray:none;stroke-opacity:1"
+           id="rect147"
+           width="1.5875"
+           height="39.6875"
+           x="26.458334"
+           y="232.83333" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.05388px;font-family:barlow;-inkscape-font-specification:barlow;writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.823081;stroke-dasharray:none;stroke-opacity:1"
+           x="49.049011"
+           y="165.84018"
+           id="text147"
+           transform="scale(0.64291006,1.5554275)"><tspan
+             sodipodi:role="line"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.05388px;font-family:barlow;-inkscape-font-specification:barlow;stroke-width:0.823081"
+             x="49.049011"
+             y="165.84018"
+             id="tspan147">Przebieg procesu rezerwacji.</tspan></text>
+      </g>
+    </g>
+    <g
+       inkscape:label="04 public"
+       transform="scale(0.26458333333333334)"
+       id="g277">
+      <g
+         inkscape:label="ZMIANA HASŁA"
+         id="g240">
+        <rect
+           x="2680.12"
+           y="2079.79"
+           width="420"
+           height="110"
+           fill="#fff5ee"
+           stroke="none"
+           stroke-width="2"
+           id="rect237" />
+        <rect
+           x="2680.12"
+           y="2079.79"
+           width="5"
+           height="110"
+           fill="#c99436"
+           stroke="none"
+           stroke-width="2"
+           id="rect238" />
+        <text
+           x="2693.12"
+           y="2104.79"
+           fill="#101010"
+           font-size="22"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="700"
+           text-anchor="start"
+           id="text238">ZMIANA HASŁA</text>
+        <text
+           x="2693.12"
+           y="2130.79"
+           fill="#101010"
+           font-size="19"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text239">Weryfikacja starego hasła.</text>
+        <text
+           x="2693.12"
+           y="2153.79"
+           fill="#101010"
+           font-size="19"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text240">Walidacja i zapis nowego skrótu.</text>
+      </g>
+      <g
+         inkscape:label="PROFIL"
+         id="g243">
+        <rect
+           x="2680.12"
+           y="1839.84"
+           width="420"
+           height="110"
+           fill="#fff5ee"
+           stroke="none"
+           stroke-width="2"
+           id="rect240" />
+        <rect
+           x="2680.12"
+           y="1839.84"
+           width="5"
+           height="110"
+           fill="#c99436"
+           stroke="none"
+           stroke-width="2"
+           id="rect241" />
+        <text
+           x="2693.12"
+           y="1864.84"
+           fill="#101010"
+           font-size="22"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="700"
+           text-anchor="start"
+           id="text241">PROFIL</text>
+        <text
+           x="2693.12"
+           y="1890.84"
+           fill="#101010"
+           font-size="19"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text242">Odczyt i aktualizacja danych.</text>
+        <text
+           x="2693.12"
+           y="1913.84"
+           fill="#101010"
+           font-size="19"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text243">Adres e-mail pozostaje niezmienny.</text>
+      </g>
+      <g
+         inkscape:label="WYLOGOWANIE"
+         id="g246">
+        <rect
+           x="2680.12"
+           y="1599.88"
+           width="420"
+           height="110"
+           fill="#fff5ee"
+           stroke="none"
+           stroke-width="2"
+           id="rect243" />
+        <rect
+           x="2680.12"
+           y="1599.88"
+           width="5"
+           height="110"
+           fill="#c99436"
+           stroke="none"
+           stroke-width="2"
+           id="rect244" />
+        <text
+           x="2693.12"
+           y="1624.88"
+           fill="#101010"
+           font-size="22"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="700"
+           text-anchor="start"
+           id="text244">WYLOGOWANIE</text>
+        <text
+           x="2693.12"
+           y="1650.88"
+           fill="#101010"
+           font-size="19"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text245">POST i token CSRF.</text>
+        <text
+           x="2693.12"
+           y="1673.88"
+           fill="#101010"
+           font-size="19"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text246">Zakończenie sesji.</text>
+      </g>
+      <g
+         inkscape:label="REJESTRACJA"
+         id="g249">
+        <rect
+           x="2680.12"
+           y="1359.92"
+           width="420"
+           height="110"
+           fill="#fff5ee"
+           stroke="none"
+           stroke-width="2"
+           id="rect246" />
+        <rect
+           x="2680.12"
+           y="1359.92"
+           width="5"
+           height="110"
+           fill="#c99436"
+           stroke="none"
+           stroke-width="2"
+           id="rect247" />
+        <text
+           x="2693.12"
+           y="1384.92"
+           fill="#101010"
+           font-size="22"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="700"
+           text-anchor="start"
+           id="text247">REJESTRACJA</text>
+        <text
+           x="2693.12"
+           y="1410.92"
+           fill="#101010"
+           font-size="19"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text248">Walidacja i utworzenie konta klienta.</text>
+        <text
+           x="2693.12"
+           y="1433.92"
+           fill="#101010"
+           font-size="19"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text249">Haszowanie hasła.</text>
+      </g>
+      <g
+         inkscape:label="LOGOWANIE"
+         id="g252">
+        <rect
+           x="2680.12"
+           y="1119.96"
+           width="420"
+           height="110"
+           fill="#fff5ee"
+           stroke="none"
+           stroke-width="2"
+           id="rect249" />
+        <rect
+           x="2680.12"
+           y="1119.96"
+           width="5"
+           height="110"
+           fill="#c99436"
+           stroke="none"
+           stroke-width="2"
+           id="rect250" />
+        <text
+           x="2693.12"
+           y="1144.96"
+           fill="#101010"
+           font-size="22"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="700"
+           text-anchor="start"
+           id="text250">LOGOWANIE</text>
+        <text
+           x="2693.12"
+           y="1170.96"
+           fill="#101010"
+           font-size="19"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text251">Weryfikacja hasła i aktywności.</text>
+        <text
+           x="2693.12"
+           y="1193.96"
+           fill="#101010"
+           font-size="19"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text252">Sesja oraz przekierowanie wg roli.</text>
+      </g>
+      <g
+         inkscape:label="STRONA GŁÓWNA"
+         id="g255">
+        <rect
+           x="2680.12"
+           y="879.0"
+           width="420"
+           height="110"
+           fill="#fff5ee"
+           stroke="none"
+           stroke-width="2"
+           id="rect252" />
+        <rect
+           x="2680.12"
+           y="879.0"
+           width="5"
+           height="110"
+           fill="#c99436"
+           stroke="none"
+           stroke-width="2"
+           id="rect253" />
+        <text
+           x="2693.12"
+           y="904.0"
+           fill="#101010"
+           font-size="22"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="700"
+           text-anchor="start"
+           id="text253">STRONA GŁÓWNA</text>
+        <text
+           x="2693.12"
+           y="930.0"
+           fill="#101010"
+           font-size="19"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text254">Informacje o salonie i ofercie.</text>
+        <text
+           x="2693.12"
+           y="953.0"
+           fill="#101010"
+           font-size="19"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text255">Przejście do logowania lub panelu.</text>
+      </g>
+      <text
+         x="100"
+         y="2587"
+         fill="#bfc2c4"
+         font-size="22"
+         font-family="Barlow, DejaVu Sans, sans-serif"
+         font-weight="400"
+         text-anchor="start"
+         id="text258">Podsumowanie i statystyki</text>
+      <text
+         x="100"
+         y="2699"
+         fill="#bfc2c4"
+         font-size="22"
+         font-family="Barlow, DejaVu Sans, sans-serif"
+         font-weight="400"
+         text-anchor="start"
+         id="text259">Konta, role i aktywność</text>
+      <text
+         x="100"
+         y="2811"
+         fill="#bfc2c4"
+         font-size="22"
+         font-family="Barlow, DejaVu Sans, sans-serif"
+         font-weight="400"
+         text-anchor="start"
+         id="text260">Kategorie usług</text>
+      <text
+         x="100"
+         y="2923"
+         fill="#bfc2c4"
+         font-size="22"
+         font-family="Barlow, DejaVu Sans, sans-serif"
+         font-weight="400"
+         text-anchor="start"
+         id="text261">Oferta, ceny i czas</text>
+      <text
+         x="100"
+         y="3035"
+         fill="#bfc2c4"
+         font-size="22"
+         font-family="Barlow, DejaVu Sans, sans-serif"
+         font-weight="400"
+         text-anchor="start"
+         id="text262">Profile i aktywność barberów</text>
+      <text
+         x="100"
+         y="3147"
+         fill="#bfc2c4"
+         font-size="22"
+         font-family="Barlow, DejaVu Sans, sans-serif"
+         font-weight="400"
+         text-anchor="start"
+         id="text263">Przypisania usług</text>
+      <text
+         x="100"
+         y="3259"
+         fill="#bfc2c4"
+         font-size="22"
+         font-family="Barlow, DejaVu Sans, sans-serif"
+         font-weight="400"
+         text-anchor="start"
+         id="text264">Tygodniowy grafik</text>
+      <text
+         x="100"
+         y="3371"
+         fill="#bfc2c4"
+         font-size="22"
+         font-family="Barlow, DejaVu Sans, sans-serif"
+         font-weight="400"
+         text-anchor="start"
+         id="text265">Filtry i statusy wizyt</text>
+      <text
+         x="850"
+         y="2587"
+         fill="#bfc2c4"
+         font-size="22"
+         font-family="Barlow, DejaVu Sans, sans-serif"
+         font-weight="400"
+         text-anchor="start"
+         id="text266">Panel startowy</text>
+      <text
+         x="850"
+         y="2699"
+         fill="#bfc2c4"
+         font-size="22"
+         font-family="Barlow, DejaVu Sans, sans-serif"
+         font-weight="400"
+         text-anchor="start"
+         id="text267">Kalendarz, API i zapis wizyty</text>
+      <text
+         x="850"
+         y="2811"
+         fill="#bfc2c4"
+         font-size="22"
+         font-family="Barlow, DejaVu Sans, sans-serif"
+         font-weight="400"
+         text-anchor="start"
+         id="text268">Własne wizyty i historia</text>
+      <text
+         x="850"
+         y="2923"
+         fill="#bfc2c4"
+         font-size="22"
+         font-family="Barlow, DejaVu Sans, sans-serif"
+         font-weight="400"
+         text-anchor="start"
+         id="text269">Anulowanie własnej wizyty</text>
+      <text
+         x="1600"
+         y="2587"
+         fill="#bfc2c4"
+         font-size="22"
+         font-family="Barlow, DejaVu Sans, sans-serif"
+         font-weight="400"
+         text-anchor="start"
+         id="text270">Podsumowanie wizyt</text>
+      <text
+         x="1600"
+         y="2699"
+         fill="#bfc2c4"
+         font-size="22"
+         font-family="Barlow, DejaVu Sans, sans-serif"
+         font-weight="400"
+         text-anchor="start"
+         id="text271">Własne wizyty i statusy</text>
+      <g
+         inkscape:label="STYLE WSPÓLNE I MODUŁOWE"
+         id="g274">
+        <rect
+           x="2335"
+           y="3610"
+           width="1390"
+           height="110"
+           fill="#fff5ee"
+           stroke="none"
+           stroke-width="2"
+           id="rect271" />
+        <rect
+           x="2335"
+           y="3610"
+           width="5"
+           height="110"
+           fill="#c99436"
+           stroke="none"
+           stroke-width="2"
+           id="rect272" />
+        <text
+           x="2348"
+           y="3635"
+           fill="#101010"
+           font-size="22"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="700"
+           text-anchor="start"
+           id="text272">STYLE WSPÓLNE I MODUŁOWE</text>
+        <text
+           x="2348"
+           y="3661"
+           fill="#101010"
+           font-size="19"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text273">variables / base / layout / components / workspace — fundament i układ.</text>
+        <text
+           x="2348"
+           y="3684"
+           fill="#101010"
+           font-size="19"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text274">admin / client / employee / public — wygląd poszczególnych ekranów.</text>
+      </g>
+      <g
+         inkscape:label="SKRYPTY MODUŁOWE"
+         id="g276">
+        <rect
+           x="835"
+           y="3520"
+           width="675"
+           height="85"
+           fill="#fff5ee"
+           stroke="none"
+           stroke-width="2"
+           id="rect274" />
+        <rect
+           x="835"
+           y="3520"
+           width="5"
+           height="85"
+           fill="#c99436"
+           stroke="none"
+           stroke-width="2"
+           id="rect275" />
+        <text
+           x="848"
+           y="3545"
+           fill="#101010"
+           font-size="22"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="700"
+           text-anchor="start"
+           id="text275">SKRYPTY MODUŁOWE</text>
+        <text
+           x="848"
+           y="3571"
+           fill="#101010"
+           font-size="19"
+           font-family="Barlow, DejaVu Sans, sans-serif"
+           font-weight="400"
+           text-anchor="start"
+           id="text276">Kalendarz AJAX, formularze i interakcje.</text>
+      </g>
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer6"
+     inkscape:label="06 Nagłówki"
+     sodipodi:insensitive="true">
+    <text
+       xml:space="preserve"
+       style="font-size:22.225px;writing-mode:lr-tb;direction:ltr;fill:#101010;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="14.85266"
+       y="31.988134"
+       id="text4"><tspan
+         sodipodi:role="line"
+         id="tspan4"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:22.225px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';fill:#f5f5f3;fill-opacity:1;stroke-width:0.264583"
+         x="14.85266"
+         y="31.988134">SHARP SOCIETY BARBER</tspan></text>
+    <rect
+       style="fill:#bfc2c4;fill-opacity:1;stroke:none;stroke-width:0.286634"
+       id="rect5"
+       width="1238.25"
+       height="0.52916664"
+       x="15.875"
+       y="47.625" />
+    <rect
+       style="fill:#007d80;fill-opacity:1;stroke:none;stroke-width:0.068696"
+       id="rect6"
+       width="84.666664"
+       height="2.1166666"
+       x="15.875"
+       y="46.831249" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:condensed;font-size:11.1125px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Semi-Bold Condensed';writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="14.874873"
+       y="63.619068"
+       id="text6"><tspan
+         sodipodi:role="line"
+         id="tspan6"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:condensed;font-size:11.1125px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Semi-Bold Condensed';fill:#f5f5f3;fill-opacity:1;stroke-width:0.264583"
+         x="14.874873"
+         y="63.619068">PROJECT STRUCTURE</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:7.40833px;font-family:'barlow condensed';-inkscape-font-specification:'barlow condensed,  Bold';writing-mode:lr-tb;direction:ltr;fill:#f5f5f3;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="15.49717"
+       y="77.112289"
+       id="text7"><tspan
+         sodipodi:role="line"
+         id="tspan7"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:barlow;-inkscape-font-specification:barlow;fill:#bfc2c4;fill-opacity:1;stroke-width:0.264583"
+         x="15.49717"
+         y="77.112289">Struktura katalogów i plików aplikacji</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#bfc2c4;stroke-width:0.264583"
+       x="1160.7522"
+       y="20.667986"
+       id="text1"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Consolas;-inkscape-font-specification:Consolas;fill:#bfc2c4;fill-opacity:1;stroke-width:0.264583"
+         x="1160.7522"
+         y="20.667986">TECHNICAL DOCUMENTATION</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.40833px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#bfc2c4;fill-opacity:1;stroke-width:0.264583"
+       x="1221.9056"
+       y="31.569647"
+       id="text2"><tspan
+         sodipodi:role="line"
+         id="tspan2"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:Consolas;-inkscape-font-specification:'Consolas Bold';fill:#c99436;fill-opacity:1;stroke-width:0.264583"
+         x="1221.9056"
+         y="31.569647">SSB / 01</tspan></text>
+    <g
+       inkscape:label="Uzupełnienie — 6"
+       transform="scale(0.26458333333333334)"
+       id="g278">
+      <path
+         d="M60 3850 H4740"
+         fill="none"
+         stroke="#555"
+         stroke-width="2"
+         stroke-linejoin="round"
+         id="path277" />
+      <text
+         x="60"
+         y="3900"
+         fill="#bfc2c4"
+         font-size="25"
+         font-family="Barlow, DejaVu Sans, sans-serif"
+         font-weight="400"
+         text-anchor="start"
+         id="text277">SSB / 01     •     Turkus: katalog     |     Złoto: plik     |     Jasna etykieta: przeznaczenie     |     Linia: zawieranie</text>
+      <text
+         x="4740"
+         y="3900"
+         fill="#c99436"
+         font-size="28"
+         font-family="Barlow, DejaVu Sans, sans-serif"
+         font-weight="700"
+         text-anchor="end"
+         id="text278">01</text>
+    </g>
+  </g>
+</svg>
